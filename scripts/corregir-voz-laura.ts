@@ -29,15 +29,15 @@ async function main() {
   const data = await res.json();
 
   const mujeres = (data.voices ?? []).filter(
-    v => v.labels?.gender?.toLowerCase() === 'female'
+    (v: { voice_id: string; name: string; labels?: Record<string, string> }) => v.labels?.gender?.toLowerCase() === 'female'
       && v.voice_id !== casting.alfonso?.voiceId
   );
 
-  const voz = mujeres.find(v =>
+  const voz = mujeres.find((v: { name: string; labels?: Record<string, string> }) =>
     /spanish|latin|español/i.test(
       JSON.stringify(v.labels)
     )
-  ) ?? mujeres.find(v =>
+  ) ?? mujeres.find((v: { name: string; labels?: Record<string, string> }) =>
     /sarah|lily|jessica|charlotte/i.test(v.name)
   ) ?? mujeres[0];
 

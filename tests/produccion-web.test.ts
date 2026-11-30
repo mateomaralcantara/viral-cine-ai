@@ -108,3 +108,13 @@ test('revisor: «guion 1» y «cara 1» con nota 9.5 son la escala 0–1, no un 
   assert.equal(bad.coincideConGuion, 1, 'una toma mala sigue suspendiendo');
   assert.equal(normalizeReview({ ...base, puntuacion: 9, coincideConGuion: 8, identidad: 9 }).coincideConGuion, 8);
 });
+
+test('sincronizar voz: quita «bocas cerradas» y pone la frase en cámara; si no cabe, no se convierte', async () => {
+  const { toLipSyncPrompt, lineFits } = await import('../lib/v7/production/lip-sync');
+  const p = toLipSyncPrompt('Primer plano. Laura mira.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos.', 'Laura', 'Estoy cansada de vivir así.');
+  assert.ok(!/bocas cerradas/i.test(p));
+  assert.ok(p.includes('Laura dice en español') && p.includes('«Estoy cansada de vivir así.»') && p.includes('Sin subtítulos.'));
+  assert.ok(toLipSyncPrompt('Plano medio.', 'Alfonso', 'Hola.').includes('«Hola.»'));
+  assert.equal(lineFits('Estoy cansada de vivir así.', 6), true);
+  assert.equal(lineFits('palabra '.repeat(30), 6), false);
+});

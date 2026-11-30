@@ -40,7 +40,8 @@
     "preparar": "node --import tsx scripts/preparar.ts",
     "revisar-archivos": "node --import tsx scripts/revisar-archivos.ts",
     "evaluar": "node --import tsx scripts/evaluar.ts",
-    "importar-tomas": "node --import tsx scripts/importar-tomas.ts"
+    "importar-tomas": "node --import tsx scripts/importar-tomas.ts",
+    "sincronizar-voz": "node --import tsx scripts/sincronizar-voz.ts"
   },
   "dependencies": {
     "@fal-ai/client": "^1.6.2",
