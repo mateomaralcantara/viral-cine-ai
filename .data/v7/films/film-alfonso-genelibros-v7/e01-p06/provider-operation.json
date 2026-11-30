@@ -9,16 +9,18 @@
   "mode": "image-to-video",
   "durationSeconds": 6,
   "estimatedUsd": 0.9,
-  "revisionId": "v20261130073817445-808296ba-0b7a-4ffa-b41a-1cf3911ab19f",
-  "promptHash": "fa81c4b6ba5950b288a560e93e47c681b6ae57428ce1b17f81edfc01c39d268c",
-  "referenceSha256": "2b39b1a167bca20f7004a7ba105a8dde6cede70c5e02b6df772353ea3e81c6c5",
+  "revisionId": "v20261130132758258-76623f8d-49ec-4679-908f-efa0a604ed33",
+  "promptHash": "22fb74576936e8c8b8752cad227763c3940bc66f2feba818d171a3cb49c52092",
+  "referenceSha256": "73063d1ddc75235423ccdb5d56b4191e0062de87ce1e8dfffe7f6a7a9cee00a1",
   "status": "review-required",
-  "createdAt": "2026-11-30T07:49:48.625Z",
-  "updatedAt": "2026-11-30T07:50:50.219Z",
+  "createdAt": "2026-11-30T13:31:17.544Z",
+  "updatedAt": "2026-11-30T13:32:53.361Z",
   "lessons": [
+    "subtitulos",
     "pantallas",
+    "labios",
     "parpadeo"
   ],
-  "operationName": "projects/trusty-entity-515002-k7/locations/us-central1/publishers/google/models/veo-3.1-fast-generate-001/operations/862deb93-739c-4702-8526-1b6240db5ee4",
+  "operationName": "projects/trusty-entity-515002-k7/locations/us-central1/publishers/google/models/veo-3.1-fast-generate-001/operations/fc1fda14-1b9a-4696-86a7-0dea99aef603",
   "candidateName": "E01-P06-veo-candidato.mp4"
 }
