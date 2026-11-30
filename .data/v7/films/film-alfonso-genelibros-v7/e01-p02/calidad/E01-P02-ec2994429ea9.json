@@ -1,0 +1,31 @@
+{
+  "puntuacion": 7,
+  "coincideConGuion": 6,
+  "identidad": 10,
+  "textoEnPantalla": false,
+  "bocasHablando": false,
+  "problemas": [
+    {
+      "tipo": "Encuadre incorrecto",
+      "gravedad": "medio",
+      "descripcion": "El guion solicita un 'Plano detalle' de la taza y el pan, pero el video muestra un plano medio del personaje.",
+      "segundo": 0
+    },
+    {
+      "tipo": "Morfismo leve",
+      "gravedad": "leve",
+      "descripcion": "Se observa un ligero parpadeo o deformación en la zona de los ojos y la frente cuando el personaje baja y sube la mirada.",
+      "segundo": 2
+    }
+  ],
+  "veredicto": "revisar",
+  "motivo": "La calidad visual y la fidelidad a la descripción del personaje son excelentes. Sin embargo, no se cumple con el requerimiento técnico de 'plano detalle', entregando en su lugar un plano medio. Es una toma útil, pero no es el encuadre solicitado.",
+  "promptSugerido": "",
+  "model": "gemini-3-flash-preview",
+  "inputTokens": 1685,
+  "outputTokens": 2199,
+  "costUsd": 0.0074395,
+  "label": "E01-P02",
+  "videoSha256": "ec2994429ea94fa5fa3eabe10b79f68b973fe4673a0c6abdf68013b710b5aebf",
+  "reviewedAt": "2026-11-30T07:45:00.542Z"
+}

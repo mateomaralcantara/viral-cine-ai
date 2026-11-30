@@ -1,0 +1,31 @@
+{
+  "puntuacion": 5,
+  "coincideConGuion": 9,
+  "identidad": 10,
+  "textoEnPantalla": false,
+  "bocasHablando": false,
+  "problemas": [
+    {
+      "tipo": "Anatomía",
+      "gravedad": "critico",
+      "descripcion": "Los dedos de la mano derecha sufren deformaciones severas y se fusionan entre sí al intentar mover las monedas.",
+      "segundo": 1
+    },
+    {
+      "tipo": "Consistencia",
+      "gravedad": "medio",
+      "descripcion": "Las monedas pierden su forma sólida y parecen fusionarse con la superficie de la mesa y los dedos.",
+      "segundo": 2
+    }
+  ],
+  "veredicto": "rehacer",
+  "motivo": "La toma captura perfectamente la atmósfera y la identidad del personaje, pero los fallos anatómicos en las manos y la falta de solidez física en las monedas son errores críticos que rompen el realismo cinematográfico.",
+  "promptSugerido": "Plano detalle cinematográfico de Alfonso, un hombre dominicano de 26 años con piel morena, cabello corto rizado y barba ligera, contando tres monedas sobre una mesa de madera vieja y deteriorada. Alfonso viste una camisa azul desgastada. La iluminación es natural y volumétrica, con una paleta de colores en azules fríos y grises que transmite una profunda melancolía. Las manos de Alfonso se mueven de forma realista y fluida, con anatomía perfecta, desplazando las monedas individualmente sin que estas se deformen ni se fusionen. La profundidad de campo es cinematográfica, manteniendo el enfoque nítido en las manos y las monedas. Sin cortes, sin texto, bocas cerradas.",
+  "model": "gemini-3-flash-preview",
+  "inputTokens": 1679,
+  "outputTokens": 2296,
+  "costUsd": 0.0077275,
+  "label": "E01-P01",
+  "videoSha256": "caa3088b4fe138d5ee9ed05532590baea244fc4e64d028cadc2d749118eed924",
+  "reviewedAt": "2026-11-30T07:40:31.340Z"
+}

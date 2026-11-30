@@ -1,0 +1,37 @@
+{
+  "puntuacion": 4,
+  "coincideConGuion": 3,
+  "identidad": 9,
+  "textoEnPantalla": false,
+  "bocasHablando": false,
+  "problemas": [
+    {
+      "tipo": "Incumplimiento de encuadre",
+      "gravedad": "critico",
+      "descripcion": "Las manos aparecen en el encuadre y manipulan las monedas, a pesar de que el guion exigía explícitamente mantenerlas fuera de la imagen.",
+      "segundo": 0
+    },
+    {
+      "tipo": "Error de atrezo",
+      "gravedad": "medio",
+      "descripcion": "Se visualizan únicamente dos monedas en lugar de las tres solicitadas por el guion.",
+      "segundo": 0
+    },
+    {
+      "tipo": "Inconsistencia de acción",
+      "gravedad": "medio",
+      "descripcion": "Las monedas se mueven y cambian de posición, cuando debían permanecer absolutamente estáticas.",
+      "segundo": 0
+    }
+  ],
+  "veredicto": "rehacer",
+  "motivo": "La toma ignora instrucciones fundamentales del guion: las manos están presentes y manipulando los objetos, lo cual se prohibió para evitar errores anatómicos. Además, el número de monedas es incorrecto y no están estáticas como se pidió.",
+  "promptSugerido": "Primer plano cinematográfico de Alfonso, joven dominicano de 26 años con piel morena, cabello negro rizado y barba ligera. Su mirada es melancólica y mantiene la boca cerrada. La atmósfera es triste con una paleta de azules fríos y grises, iluminación volumétrica natural y profundidad de campo selectiva. El encuadre se limita estrictamente al rostro y los hombros de Alfonso; las manos y brazos quedan totalmente fuera de la imagen, sin aparecer en ningún momento. En la parte inferior, sobre una mesa de madera muy deteriorada, se ven tres monedas metálicas apoyadas, completamente inmóviles y estáticas. Movimiento de cámara frontal muy lento y suave. Imagen fotorrealista de alta calidad, sin textos ni subtítulos.",
+  "model": "gemini-3-flash-preview",
+  "inputTokens": 1689,
+  "outputTokens": 2119,
+  "costUsd": 0.0072015,
+  "label": "E01-P01",
+  "videoSha256": "d13b801cc0e794738969deb1c8a893c80c146a38a797b52347792d3d73ba31b8",
+  "reviewedAt": "2026-11-30T07:48:47.216Z"
+}

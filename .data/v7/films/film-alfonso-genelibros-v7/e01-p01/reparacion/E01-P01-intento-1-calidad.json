@@ -1,0 +1,34 @@
+{
+  "puntuacion": 5,
+  "coincideConGuion": 0.6,
+  "identidad": 1,
+  "textoEnPantalla": false,
+  "bocasHablando": false,
+  "problemas": [
+    {
+      "tipo": "Encuadre",
+      "gravedad": "critico",
+      "descripcion": "Las manos aparecen en la parte inferior del encuadre, violando la instrucción directa del guion de mantenerlas fuera para evitar problemas anatómicos.",
+      "segundo": 0
+    },
+    {
+      "tipo": "Anatomía",
+      "gravedad": "medio",
+      "descripcion": "Los dedos presentan deformaciones y movimientos erráticos al intentar interactuar con las monedas.",
+      "segundo": 1
+    },
+    {
+      "tipo": "Acción",
+      "gravedad": "medio",
+      "descripcion": "Las monedas no permanecen estáticas como indicaba el guion; hay una distorsión visual en el área donde el personaje interactúa con ellas.",
+      "segundo": 2
+    }
+  ],
+  "veredicto": "rehacer",
+  "motivo": "La toma falla en una instrucción técnica crítica del guion: el encuadre debía excluir las manos para garantizar la calidad anatómica. Al incluirlas, se aprecian deformaciones en los dedos que rompen el fotorrealismo.",
+  "promptSugerido": "Primer plano cinematográfico de Alfonso, joven dominicano de 26 años con piel morena, cabello negro rizado y barba ligera, cuya mirada melancólica permanece fija hacia abajo con la boca cerrada. La atmósfera exhala una tristeza profunda a través de una paleta de azules fríos y grises, utilizando iluminación volumétrica natural. La toma se centra exclusivamente en el rostro y los hombros, asegurando que las manos queden totalmente fuera del encuadre para evitar errores anatómicos. En la parte inferior, sobre una mesa deteriorada, se ven tres monedas metálicas absolutamente estáticas. Movimiento de cámara frontal extremadamente lento y suave, manteniendo la nitidez y el fotorrealismo. Sin texto ni subtítulos.",
+  "model": "gemini-3-flash-preview",
+  "inputTokens": 1689,
+  "outputTokens": 1500,
+  "costUsd": 0.0053445
+}

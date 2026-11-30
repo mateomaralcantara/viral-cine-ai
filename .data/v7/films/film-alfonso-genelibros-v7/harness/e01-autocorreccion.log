@@ -1,0 +1,500 @@
+FAMILIA DE AGENTES vigilando E01 · La pobreza
+Puede regenerar hasta US$5.00 en total.
+The user provided project/location will take precedence over the API key from the environment variables.
+The user provided project/location will take precedence over the API key from the environment variables.
+
+[3:40:13] E01-P01 · Alfonso cuenta sus últimas tres monedas sobre una mesa deteriorada — la familia de agentes la revisa
+PUERTA DE CALIDAD activa: ninguna toma se fija si tiene un solo error.
+AGENTE PULIR — EL PRECIO DE NO CREER EN MI
+Puede regenerar con Veo hasta US$5.00 (los bloqueos no cuestan).
+
+=== RONDA 1 de 3 ===
+Película: EL PRECIO DE NO CREER EN MI
+Tomas por revisar: 1. Costo estimado: ~US$0.01 · sin portada (copia portada.jpg en la carpeta de la película para comparar caras)
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P01... REHACER  5/10  (gemini-3-flash-preview)
+
+=== INFORME DE CALIDAD ===
+  REHACER E01-P01  5/10  guion 9/10  cara 10/10  La toma captura perfectamente la atmósfera y la identidad del personaje, pero los fallos anatómicos en las manos y la falta de solidez física en las monedas son errores críticos que rompen el realismo cinematográfico.
+           - [critico] Anatomía: Los dedos de la mano derecha sufren deformaciones severas y se fusionan entre sí al intentar mover las monedas. (seg. 1)
+           - [medio] Consistencia: Las monedas pierden su forma sólida y parecen fusionarse con la superficie de la mesa y los dedos. (seg. 2)
+
+  Media 5.0/10 · aprobar 0 · revisar 0 · rehacer 1 · costo de revisión ~US$0.008
+  Informe con los textos sugeridos: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\calidad\informe-20261130074031.md
+The user provided project/location will take precedence over the API key from the environment variables.
+AGENTE REPARADOR — EL PRECIO DE NO CREER EN MI (repara y verifica con IA)
+
+  E01-P01  REHACER 5/10
+     · Zoom hacia arriba para sacar las manos del encuadre
+     · Igualar color y dar nitidez ligera
+     intento 1: 5/10 (rehacer) -> no mejora lo suficiente
+     intento 2: 3/10 (rehacer) -> no mejora lo suficiente
+
+=== RESUMEN ===
+  Reparadas (el montaje ya las usa): ninguna
+  Sin mejora suficiente (se queda el original): E01-P01
+  Costo de verificación: ~US$0.013 · reparaciones: US$0 (FFmpeg local)
+
+Siguiente: npm run montar -- film-alfonso-genelibros-v7
+  E01-P01  NO PASA LA PUERTA:
+     · El revisor dijo «rehacer».
+     · Nota 5/10 (mínimo 8).
+     · Crítico · Anatomía: Los dedos de la mano derecha sufren deformaciones severas y se fusionan entre sí al intentar mover las monedas.
+     · Consistencia: Las monedas pierden su forma sólida y parecen fusionarse con la superficie de la mesa y los dedos.
+The user provided project/location will take precedence over the API key from the environment variables.
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P01  REGENERANDO  5/10 → nueva versión enviada (US$0.90)
+
+=== RONDA 2 de 3 ===
+The user provided project/location will take precedence over the API key from the environment variables.
+The user provided project/location will take precedence over the API key from the environment variables.
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P01: review-required
+Película: EL PRECIO DE NO CREER EN MI
+Tomas por revisar: 1. Costo estimado: ~US$0.01 · sin portada (copia portada.jpg en la carpeta de la película para comparar caras)
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P01... REHACER  5/10  (gemini-3-flash-preview)
+
+=== INFORME DE CALIDAD ===
+  REHACER E01-P01  5/10  guion 6/10  cara 10/10  La toma falla en la cantidad de elementos clave (monedas) y presenta problemas graves de anatomía en las manos, lo que invalida la calidad cinematográfica requerida.
+           - [medio] Contenido: Solo aparecen dos monedas sobre la mesa en lugar de las tres especificadas en el guion. (seg. 0)
+           - [critico] Anatomía: Las manos y dedos de Alfonso presentan deformaciones y movimientos poco naturales (morphing) al inicio de la toma. (seg. 0)
+
+  Media 5.0/10 · aprobar 0 · revisar 0 · rehacer 1 · costo de revisión ~US$0.006
+  Informe con los textos sugeridos: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\calidad\informe-20261130074314.md
+The user provided project/location will take precedence over the API key from the environment variables.
+AGENTE REPARADOR — EL PRECIO DE NO CREER EN MI (repara y verifica con IA)
+
+  E01-P01  REHACER 5/10
+     · Zoom hacia arriba para sacar las manos del encuadre
+     · Igualar color y dar nitidez ligera
+     intento 1: 5/10 (rehacer) -> no mejora lo suficiente
+     intento 2: 7/10 (revisar) -> ACEPTADA
+
+=== RESUMEN ===
+  Reparadas (el montaje ya las usa): E01-P01
+  Sin mejora suficiente (se queda el original): ninguna
+  Costo de verificación: ~US$0.013 · reparaciones: US$0 (FFmpeg local)
+
+Siguiente: npm run montar -- film-alfonso-genelibros-v7
+Película: EL PRECIO DE NO CREER EN MI
+Tomas por revisar: 1. Costo estimado: ~US$0.01 · sin portada (copia portada.jpg en la carpeta de la película para comparar caras)
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P01... REHACER  5/10  (gemini-3-flash-preview)
+
+=== INFORME DE CALIDAD ===
+  REHACER E01-P01  5/10  guion 8/10  cara 10/10  La toma presenta fallos anatómicos críticos en las manos, con dedos que se deforman y se mueven de forma irreal. Además, no se muestran las monedas que son el foco de la acción descrita en el guion.
+           - [critico] Anatomía: Las manos en la parte inferior del encuadre presentan deformaciones significativas y movimientos antinaturales en los dedos. (seg. 0)
+           - [medio] Ausencia de elementos: Las tres monedas mencionadas en el guion no son visibles en el plano, a pesar de que el personaje mira hacia ellas. (seg. 0)
+
+  Media 5.0/10 · aprobar 0 · revisar 0 · rehacer 1 · costo de revisión ~US$0.005
+  Informe con los textos sugeridos: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\calidad\informe-20261130074408.md
+  E01-P01  NO PASA LA PUERTA:
+     · El revisor dijo «rehacer».
+     · Nota 5/10 (mínimo 8).
+     · Crítico · Anatomía: Las manos en la parte inferior del encuadre presentan deformaciones significativas y movimientos antinaturales en los dedos.
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P01  MEJORABLE  Ya hay una operación de Veo en curso en esta escena. Espera y recupera la misma tarea.
+
+=== RONDA 3 de 3 ===
+Película: EL PRECIO DE NO CREER EN MI
+Tomas por revisar: 0 (ya revisadas: 1). Costo estimado: ~US$0.00 · sin portada (copia portada.jpg en la carpeta de la película para comparar caras)
+The user provided project/location will take precedence over the API key from the environment variables.
+
+=== INFORME DE CALIDAD ===
+  REHACER E01-P01  5/10  guion 6/10  cara 10/10  La toma falla en la cantidad de elementos clave (monedas) y presenta problemas graves de anatomía en las manos, lo que invalida la calidad cinematográfica requerida.  ->  REPARADA 7/10 (revisar) · la película usa esta
+           - [medio] Contenido: Solo aparecen dos monedas sobre la mesa en lugar de las tres especificadas en el guion. (seg. 0)
+           - [critico] Anatomía: Las manos y dedos de Alfonso presentan deformaciones y movimientos poco naturales (morphing) al inicio de la toma. (seg. 0)
+
+  Media 5.0/10 · aprobar 0 · revisar 0 · rehacer 1 · costo de revisión ~US$0.006
+  Informe con los textos sugeridos: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\calidad\informe-20261130074421.md
+  E01-P01  NO PASA LA PUERTA:
+     · El revisor dijo «rehacer».
+     · Nota 5/10 (mínimo 8).
+     · Crítico · Anatomía: Las manos en la parte inferior del encuadre presentan deformaciones significativas y movimientos antinaturales en los dedos.
+The user provided project/location will take precedence over the API key from the environment variables.
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P01  REGENERANDO  5/10 → nueva versión enviada (US$0.90)
+
+=== LECCIONES ACTIVAS (se aplican solas a cada toma nueva) ===
+  ✓ Veo incrusta subtítulos cuando hay diálogo (del piloto)
+  ✓ Monitores y pantallas aparecen con números, letras o interfaz (del piloto)
+  ✓ La línea del monitor se dibuja sobre la cortina, la almohada o la cara (del piloto)
+  ✓ Manos y dedos deformes o fusionados (del piloto)
+  ✓ Labios que no sincronizan o palabras inventadas (del piloto)
+  ✓ El personaje habla al vacío en lugar de a quien escucha (del piloto)
+  ✓ Parpadeos, glitches y saltos de imagen (vista 34 veces)
+  ✓ Contacto físico mal resuelto entre personajes (vista 21 veces)
+  ✓ Caminar deslizándose sin peso (vista 3 veces)
+
+=== RESUMEN ===
+  E01-P01  REGENERANDO  5/10 → nueva versión enviada (US$0.90)
+  Gasto en video de este agente: ~US$1.80 de US$5.00. Siguiente: npm run montar -- film-alfonso-genelibros-v7
+
+[3:44:36] E01-P02 · Una taza vieja y un pedazo de pan sobre la mesa de Alfonso — la familia de agentes la revisa
+PUERTA DE CALIDAD activa: ninguna toma se fija si tiene un solo error.
+AGENTE PULIR — EL PRECIO DE NO CREER EN MI
+Puede regenerar con Veo hasta US$1.40 (los bloqueos no cuestan).
+
+=== RONDA 1 de 3 ===
+Película: EL PRECIO DE NO CREER EN MI
+Tomas por revisar: 1. Costo estimado: ~US$0.01 · sin portada (copia portada.jpg en la carpeta de la película para comparar caras)
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P02... REVISAR  7/10  (gemini-3-flash-preview)
+
+=== INFORME DE CALIDAD ===
+  REVISAR E01-P02  7/10  guion 6/10  cara 10/10  La calidad visual y la fidelidad a la descripción del personaje son excelentes. Sin embargo, no se cumple con el requerimiento técnico de 'plano detalle', entregando en su lugar un plano medio. Es una toma útil, pero no es el encuadre solicitado.
+           - [medio] Encuadre incorrecto: El guion solicita un 'Plano detalle' de la taza y el pan, pero el video muestra un plano medio del personaje. (seg. 0)
+
+  Media 7.0/10 · aprobar 0 · revisar 1 · rehacer 0 · costo de revisión ~US$0.007
+  Informe con los textos sugeridos: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\calidad\informe-20261130074500.md
+  E01-P02  NO PASA LA PUERTA:
+     · El revisor dijo «revisar».
+     · Nota 7/10 (mínimo 8).
+     · No sigue el guion (6/10, mínimo 7).
+The user provided project/location will take precedence over the API key from the environment variables.
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P02  REGENERANDO  7/10 → nueva versión enviada (US$0.90)
+
+=== RONDA 2 de 3 ===
+The user provided project/location will take precedence over the API key from the environment variables.
+The user provided project/location will take precedence over the API key from the environment variables.
+The user provided project/location will take precedence over the API key from the environment variables.
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P02: review-required
+Película: EL PRECIO DE NO CREER EN MI
+Tomas por revisar: 1. Costo estimado: ~US$0.01 · sin portada (copia portada.jpg en la carpeta de la película para comparar caras)
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P02... REVISAR  7/10  (gemini-3-flash-preview)
+
+=== INFORME DE CALIDAD ===
+  REVISAR E01-P02  7/10  guion 6/10  cara 10/10  Aunque la calidad visual y la identidad del personaje son excelentes, el encuadre no respeta el 'plano detalle' solicitado ni la instrucción de mantener las manos fuera del primer plano.
+           - [medio] Encuadre: El guion solicita un plano detalle de la taza y el pan, pero el video muestra un plano medio de Alfonso. (seg. 0)
+
+  Media 7.0/10 · aprobar 0 · revisar 1 · rehacer 0 · costo de revisión ~US$0.007
+  Informe con los textos sugeridos: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\calidad\informe-20261130074659.md
+  E01-P02  NO PASA LA PUERTA:
+     · El revisor dijo «revisar».
+     · Nota 7/10 (mínimo 8).
+     · No sigue el guion (6/10, mínimo 7).
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P02  MEJORABLE  7/10 · texto corregido guardado; para regenerarla: --hasta
+
+=== RONDA 3 de 3 ===
+Película: EL PRECIO DE NO CREER EN MI
+Tomas por revisar: 0 (ya revisadas: 1). Costo estimado: ~US$0.00 · sin portada (copia portada.jpg en la carpeta de la película para comparar caras)
+The user provided project/location will take precedence over the API key from the environment variables.
+
+=== INFORME DE CALIDAD ===
+  REVISAR E01-P02  7/10  guion 6/10  cara 10/10  Aunque la calidad visual y la identidad del personaje son excelentes, el encuadre no respeta el 'plano detalle' solicitado ni la instrucción de mantener las manos fuera del primer plano.
+           - [medio] Encuadre: El guion solicita un plano detalle de la taza y el pan, pero el video muestra un plano medio de Alfonso. (seg. 0)
+
+  Media 7.0/10 · aprobar 0 · revisar 1 · rehacer 0 · costo de revisión ~US$0.007
+  Informe con los textos sugeridos: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\calidad\informe-20261130074710.md
+  E01-P02  NO PASA LA PUERTA:
+     · El revisor dijo «revisar».
+     · Nota 7/10 (mínimo 8).
+     · No sigue el guion (6/10, mínimo 7).
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P02  MEJORABLE  7/10 · texto corregido guardado; para regenerarla: --hasta
+
+=== LECCIONES ACTIVAS (se aplican solas a cada toma nueva) ===
+  ✓ Veo incrusta subtítulos cuando hay diálogo (del piloto)
+  ✓ Monitores y pantallas aparecen con números, letras o interfaz (del piloto)
+  ✓ La línea del monitor se dibuja sobre la cortina, la almohada o la cara (del piloto)
+  ✓ Manos y dedos deformes o fusionados (del piloto)
+  ✓ Labios que no sincronizan o palabras inventadas (del piloto)
+  ✓ El personaje habla al vacío en lugar de a quien escucha (del piloto)
+  ✓ Parpadeos, glitches y saltos de imagen (vista 35 veces)
+  ✓ Contacto físico mal resuelto entre personajes (vista 21 veces)
+  ✓ Caminar deslizándose sin peso (vista 3 veces)
+
+=== RESUMEN ===
+  E01-P02  MEJORABLE    7/10 · texto corregido guardado; para regenerarla: --hasta
+  Gasto en video de este agente: ~US$0.90 de US$1.40. Siguiente: npm run montar -- film-alfonso-genelibros-v7
+
+[3:47:17] E01-P03 · Alfonso entrega una pequeña flor a Laura en su habitación humilde — la familia de agentes la revisa
+PUERTA DE CALIDAD activa: ninguna toma se fija si tiene un solo error.
+AGENTE PULIR — EL PRECIO DE NO CREER EN MI
+Modo gratis: diagnostica, repara y corrige textos; no regenera video (usa --hasta para permitirlo).
+
+=== RONDA 1 de 3 ===
+Película: EL PRECIO DE NO CREER EN MI
+Tomas por revisar: 1. Costo estimado: ~US$0.01 · sin portada (copia portada.jpg en la carpeta de la película para comparar caras)
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P03... REVISAR  7/10  (gemini-3-flash-preview)
+
+=== INFORME DE CALIDAD ===
+  REVISAR E01-P03  7/10  guion 10/10  cara 10/10  La toma cumple muy bien con la estética, la iluminación y la caracterización de los personajes, pero los fallos anatómicos en las manos durante la acción principal requieren una revisión técnica.
+           - [medio] Anatomía: Las manos de Alfonso y Laura presentan deformaciones y fusiones de dedos al interactuar con el tallo de la flor. (seg. 2)
+
+  Media 7.0/10 · aprobar 0 · revisar 1 · rehacer 0 · costo de revisión ~US$0.007
+  Informe con los textos sugeridos: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\calidad\informe-20261130074732.md
+  E01-P03  NO PASA LA PUERTA:
+     · El revisor dijo «revisar».
+     · Nota 7/10 (mínimo 8).
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P03  MEJORABLE  7/10 · texto corregido guardado; para regenerarla: --hasta
+
+Modo gratis: lo pendiente necesita generar video (usa --hasta o el estudio). Fin.
+
+=== LECCIONES ACTIVAS (se aplican solas a cada toma nueva) ===
+  ✓ Veo incrusta subtítulos cuando hay diálogo (del piloto)
+  ✓ Monitores y pantallas aparecen con números, letras o interfaz (del piloto)
+  ✓ La línea del monitor se dibuja sobre la cortina, la almohada o la cara (del piloto)
+  ✓ Manos y dedos deformes o fusionados (del piloto)
+  ✓ Labios que no sincronizan o palabras inventadas (del piloto)
+  ✓ El personaje habla al vacío en lugar de a quien escucha (del piloto)
+  ✓ Parpadeos, glitches y saltos de imagen (vista 36 veces)
+  ✓ Contacto físico mal resuelto entre personajes (vista 21 veces)
+  ✓ Caminar deslizándose sin peso (vista 3 veces)
+
+=== RESUMEN ===
+  E01-P03  MEJORABLE    7/10 · texto corregido guardado; para regenerarla: --hasta
+  Gasto en video de este agente: ~US$0.00. Siguiente: npm run montar -- film-alfonso-genelibros-v7
+The user provided project/location will take precedence over the API key from the environment variables.
+
+[3:48:26] E01-P01 · Alfonso cuenta sus últimas tres monedas sobre una mesa deteriorada — la familia de agentes la revisa
+PUERTA DE CALIDAD activa: ninguna toma se fija si tiene un solo error.
+AGENTE PULIR — EL PRECIO DE NO CREER EN MI
+Modo gratis: diagnostica, repara y corrige textos; no regenera video (usa --hasta para permitirlo).
+
+=== RONDA 1 de 3 ===
+Película: EL PRECIO DE NO CREER EN MI
+Tomas por revisar: 1. Costo estimado: ~US$0.01 · sin portada (copia portada.jpg en la carpeta de la película para comparar caras)
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P01... REHACER  4/10  (gemini-3-flash-preview)
+
+=== INFORME DE CALIDAD ===
+  REHACER E01-P01  4/10  guion 3/10  cara 9/10  La toma ignora instrucciones fundamentales del guion: las manos están presentes y manipulando los objetos, lo cual se prohibió para evitar errores anatómicos. Además, el número de monedas es incorrecto y no están estáticas como se pidió.
+           - [critico] Incumplimiento de encuadre: Las manos aparecen en el encuadre y manipulan las monedas, a pesar de que el guion exigía explícitamente mantenerlas fuera de la imagen. (seg. 0)
+           - [medio] Error de atrezo: Se visualizan únicamente dos monedas en lugar de las tres solicitadas por el guion. (seg. 0)
+           - [medio] Inconsistencia de acción: Las monedas se mueven y cambian de posición, cuando debían permanecer absolutamente estáticas. (seg. 0)
+
+  Media 4.0/10 · aprobar 0 · revisar 0 · rehacer 1 · costo de revisión ~US$0.007
+  Informe con los textos sugeridos: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\calidad\informe-20261130074847.md
+The user provided project/location will take precedence over the API key from the environment variables.
+AGENTE REPARADOR — EL PRECIO DE NO CREER EN MI (repara y verifica con IA)
+
+  E01-P01  REHACER 4/10
+     · Zoom hacia arriba para sacar las manos del encuadre
+     · Igualar color y dar nitidez ligera
+     intento 1: 5/10 (rehacer) -> no mejora lo suficiente
+     intento 2: 9/10 (aprobar) -> ACEPTADA
+
+=== RESUMEN ===
+  Reparadas (el montaje ya las usa): E01-P01
+  Sin mejora suficiente (se queda el original): ninguna
+  Costo de verificación: ~US$0.014 · reparaciones: US$0 (FFmpeg local)
+
+Siguiente: npm run montar -- film-alfonso-genelibros-v7
+Película: EL PRECIO DE NO CREER EN MI
+Tomas por revisar: 1. Costo estimado: ~US$0.01 · sin portada (copia portada.jpg en la carpeta de la película para comparar caras)
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P01... REVISAR  7.5/10  (gemini-3-flash-preview)
+
+=== INFORME DE CALIDAD ===
+  REVISAR E01-P01  7.5/10  guion 7/10  cara 10/10  La calidad cinematografica y la fidelidad a la identidad de Alfonso son excelentes. Sin embargo, el elemento narrativo clave (las monedas) no aparece en el encuadre, lo que genera una desconexion con el guion tecnico.
+           - [medio] Ausencia de elementos: Las tres monedas mencionadas en el guion no son visibles sobre la mesa, lo que invalida la accion de contar descrita en el texto. (seg. 0)
+
+  Media 7.5/10 · aprobar 0 · revisar 1 · rehacer 0 · costo de revisión ~US$0.009
+  Informe con los textos sugeridos: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\calidad\informe-20261130074956.md
+  E01-P01  NO PASA LA PUERTA:
+     · El revisor dijo «revisar».
+     · Nota 7.5/10 (mínimo 8).
+     · Ausencia de elementos: Las tres monedas mencionadas en el guion no son visibles sobre la mesa, lo que invalida la accion de contar descrita en el texto.
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P01  MEJORABLE  4/10 · texto corregido guardado; para regenerarla: --hasta
+
+Modo gratis: lo pendiente necesita generar video (usa --hasta o el estudio). Fin.
+
+=== LECCIONES ACTIVAS (se aplican solas a cada toma nueva) ===
+  ✓ Veo incrusta subtítulos cuando hay diálogo (del piloto)
+  ✓ Monitores y pantallas aparecen con números, letras o interfaz (del piloto)
+  ✓ La línea del monitor se dibuja sobre la cortina, la almohada o la cara (del piloto)
+  ✓ Manos y dedos deformes o fusionados (del piloto)
+  ✓ Labios que no sincronizan o palabras inventadas (del piloto)
+  ✓ El personaje habla al vacío en lugar de a quien escucha (del piloto)
+  ✓ Parpadeos, glitches y saltos de imagen (vista 36 veces)
+  ✓ Contacto físico mal resuelto entre personajes (vista 21 veces)
+  ✓ Caminar deslizándose sin peso (vista 3 veces)
+
+=== RESUMEN ===
+  E01-P01  MEJORABLE    4/10 · texto corregido guardado; para regenerarla: --hasta
+  Gasto en video de este agente: ~US$0.00. Siguiente: npm run montar -- film-alfonso-genelibros-v7
+
+[3:50:05] E01-P02 · Una taza vieja y un pedazo de pan sobre la mesa de Alfonso — la familia de agentes la revisa
+PUERTA DE CALIDAD activa: ninguna toma se fija si tiene un solo error.
+AGENTE PULIR — EL PRECIO DE NO CREER EN MI
+Modo gratis: diagnostica, repara y corrige textos; no regenera video (usa --hasta para permitirlo).
+
+=== RONDA 1 de 3 ===
+Película: EL PRECIO DE NO CREER EN MI
+Tomas por revisar: 0 (ya revisadas: 1). Costo estimado: ~US$0.00 · sin portada (copia portada.jpg en la carpeta de la película para comparar caras)
+The user provided project/location will take precedence over the API key from the environment variables.
+
+=== INFORME DE CALIDAD ===
+  REVISAR E01-P02  7/10  guion 6/10  cara 10/10  Aunque la calidad visual y la identidad del personaje son excelentes, el encuadre no respeta el 'plano detalle' solicitado ni la instrucción de mantener las manos fuera del primer plano.
+           - [medio] Encuadre: El guion solicita un plano detalle de la taza y el pan, pero el video muestra un plano medio de Alfonso. (seg. 0)
+
+  Media 7.0/10 · aprobar 0 · revisar 1 · rehacer 0 · costo de revisión ~US$0.007
+  Informe con los textos sugeridos: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\calidad\informe-20261130075007.md
+  E01-P02  NO PASA LA PUERTA:
+     · El revisor dijo «revisar».
+     · Nota 7/10 (mínimo 8).
+     · No sigue el guion (6/10, mínimo 7).
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P02  MEJORABLE  7/10 · texto corregido guardado; para regenerarla: --hasta
+
+Modo gratis: lo pendiente necesita generar video (usa --hasta o el estudio). Fin.
+
+=== LECCIONES ACTIVAS (se aplican solas a cada toma nueva) ===
+  ✓ Veo incrusta subtítulos cuando hay diálogo (del piloto)
+  ✓ Monitores y pantallas aparecen con números, letras o interfaz (del piloto)
+  ✓ La línea del monitor se dibuja sobre la cortina, la almohada o la cara (del piloto)
+  ✓ Manos y dedos deformes o fusionados (del piloto)
+  ✓ Labios que no sincronizan o palabras inventadas (del piloto)
+  ✓ El personaje habla al vacío en lugar de a quien escucha (del piloto)
+  ✓ Parpadeos, glitches y saltos de imagen (vista 36 veces)
+  ✓ Contacto físico mal resuelto entre personajes (vista 21 veces)
+  ✓ Caminar deslizándose sin peso (vista 3 veces)
+
+=== RESUMEN ===
+  E01-P02  MEJORABLE    7/10 · texto corregido guardado; para regenerarla: --hasta
+  Gasto en video de este agente: ~US$0.00. Siguiente: npm run montar -- film-alfonso-genelibros-v7
+
+[3:50:15] E01-P04 · Laura contempla con frustración las paredes deterioradas de la habitación — la familia de agentes la revisa
+PUERTA DE CALIDAD activa: ninguna toma se fija si tiene un solo error.
+AGENTE PULIR — EL PRECIO DE NO CREER EN MI
+Modo gratis: diagnostica, repara y corrige textos; no regenera video (usa --hasta para permitirlo).
+
+=== RONDA 1 de 3 ===
+Película: EL PRECIO DE NO CREER EN MI
+Tomas por revisar: 1. Costo estimado: ~US$0.01 · sin portada (copia portada.jpg en la carpeta de la película para comparar caras)
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P04... APROBAR  9.5/10  (gemini-3-flash-preview)
+
+=== INFORME DE CALIDAD ===
+  OK      E01-P04  9.5/10  guion 10/10  cara 10/10  La toma es de una calidad cinematográfica excepcional. El personaje de Laura coincide plenamente con la descripción física (etnia, cabello, ojos y vestuario). La atmósfera de tristeza y frustración se logra mediante una excelente iluminación volumétrica y una paleta de colores fríos. No se detectan problemas de anatomía, texto en pantalla ni movimientos labiales, cumpliendo estrictamente con todas las reglas de producción.
+
+  Media 9.5/10 · aprobar 1 · revisar 0 · rehacer 0 · costo de revisión ~US$0.006
+  Informe con los textos sugeridos: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\calidad\informe-20261130075029.md
+  E01-P04  BIEN  PASÓ LA PUERTA (sin errores) · FIJADA
+
+Todo está bien. Fin.
+
+=== LECCIONES ACTIVAS (se aplican solas a cada toma nueva) ===
+  ✓ Veo incrusta subtítulos cuando hay diálogo (del piloto)
+  ✓ Monitores y pantallas aparecen con números, letras o interfaz (del piloto)
+  ✓ La línea del monitor se dibuja sobre la cortina, la almohada o la cara (del piloto)
+  ✓ Manos y dedos deformes o fusionados (del piloto)
+  ✓ Labios que no sincronizan o palabras inventadas (del piloto)
+  ✓ El personaje habla al vacío en lugar de a quien escucha (del piloto)
+  ✓ Parpadeos, glitches y saltos de imagen (vista 36 veces)
+  ✓ Contacto físico mal resuelto entre personajes (vista 21 veces)
+  ✓ Caminar deslizándose sin peso (vista 3 veces)
+
+=== RESUMEN ===
+  E01-P04  BIEN         PASÓ LA PUERTA (sin errores) · FIJADA
+  Gasto en video de este agente: ~US$0.00. Siguiente: npm run montar -- film-alfonso-genelibros-v7
+
+[3:50:29] E01-P05 · Alfonso muestra a Laura su cuaderno de historias escritas a mano — la familia de agentes la revisa
+PUERTA DE CALIDAD activa: ninguna toma se fija si tiene un solo error.
+Fijadas (no se tocan): E01-P04
+AGENTE PULIR — EL PRECIO DE NO CREER EN MI
+Modo gratis: diagnostica, repara y corrige textos; no regenera video (usa --hasta para permitirlo).
+
+=== RONDA 1 de 3 ===
+Película: EL PRECIO DE NO CREER EN MI
+Tomas por revisar: 1. Costo estimado: ~US$0.01 · sin portada (copia portada.jpg en la carpeta de la película para comparar caras)
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P05... REHACER  5/10  (gemini-3-flash-preview)
+
+=== INFORME DE CALIDAD ===
+  REHACER E01-P05  5/10  guion 10/10  cara 10/10  Aunque la estética y los personajes son correctos, el movimiento del cuaderno es defectuoso; las páginas parpadean y cambian de forma de manera irreal, lo cual es un fallo técnico grave para una producción cinematográfica.
+           - [critico] animación: Las páginas del cuaderno sufren de flickering intenso y se deforman de manera poco natural al ser pasadas. (seg. 1)
+           - [medio] anatomía: Los dedos de Alfonso muestran inestabilidad y ligeras deformaciones al interactuar con el papel. (seg. 2)
+
+  Media 5.0/10 · aprobar 0 · revisar 0 · rehacer 1 · costo de revisión ~US$0.008
+  Informe con los textos sugeridos: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\calidad\informe-20261130075052.md
+The user provided project/location will take precedence over the API key from the environment variables.
+AGENTE REPARADOR — EL PRECIO DE NO CREER EN MI (repara y verifica con IA)
+
+  E01-P05  REHACER 5/10
+     · Quitar parpadeo y ruido
+     · Zoom hacia arriba para sacar las manos del encuadre
+     · Igualar color y dar nitidez ligera
+     intento 1: 4/10 (rehacer) -> no mejora lo suficiente
+     intento 2: el revisor falló: fetch failed
+
+=== RESUMEN ===
+  Reparadas (el montaje ya las usa): ninguna
+  Sin mejora suficiente (se queda el original): E01-P05
+  Costo de verificación: ~US$0.004 · reparaciones: US$0 (FFmpeg local)
+
+Siguiente: npm run montar -- film-alfonso-genelibros-v7
+  E01-P05  NO PASA LA PUERTA:
+     · El revisor dijo «rehacer».
+     · Nota 5/10 (mínimo 8).
+     · Crítico · animación: Las páginas del cuaderno sufren de flickering intenso y se deforman de manera poco natural al ser pasadas.
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P05  MEJORABLE  5/10 · texto corregido guardado; para regenerarla: --hasta
+
+Modo gratis: lo pendiente necesita generar video (usa --hasta o el estudio). Fin.
+
+=== LECCIONES ACTIVAS (se aplican solas a cada toma nueva) ===
+  ✓ Veo incrusta subtítulos cuando hay diálogo (del piloto)
+  ✓ Monitores y pantallas aparecen con números, letras o interfaz (del piloto)
+  ✓ La línea del monitor se dibuja sobre la cortina, la almohada o la cara (del piloto)
+  ✓ Manos y dedos deformes o fusionados (del piloto)
+  ✓ Labios que no sincronizan o palabras inventadas (del piloto)
+  ✓ El personaje habla al vacío en lugar de a quien escucha (del piloto)
+  ✓ Parpadeos, glitches y saltos de imagen (vista 37 veces)
+  ✓ Contacto físico mal resuelto entre personajes (vista 21 veces)
+  ✓ Caminar deslizándose sin peso (vista 3 veces)
+
+=== RESUMEN ===
+  E01-P05  MEJORABLE    5/10 · texto corregido guardado; para regenerarla: --hasta
+  Gasto en video de este agente: ~US$0.00. Siguiente: npm run montar -- film-alfonso-genelibros-v7
+
+[8:17:20] E01-P06 · Laura mira discretamente un mensaje en su teléfono móvil — la familia de agentes la revisa
+PUERTA DE CALIDAD activa: ninguna toma se fija si tiene un solo error.
+Fijadas (no se tocan): E01-P04
+AGENTE PULIR — EL PRECIO DE NO CREER EN MI
+Modo gratis: diagnostica, repara y corrige textos; no regenera video (usa --hasta para permitirlo).
+
+=== RONDA 1 de 3 ===
+Película: EL PRECIO DE NO CREER EN MI
+Tomas por revisar: 1. Costo estimado: ~US$0.01 · sin portada (copia portada.jpg en la carpeta de la película para comparar caras)
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P06... REVISAR  7.5/10  (gemini-3-flash-preview)
+
+=== INFORME DE CALIDAD ===
+  REVISAR E01-P06  7.5/10  guion 10/10  cara 10/10  La toma es excelente en términos de atmósfera, iluminación y fidelidad al personaje, pero los artefactos visuales en las manos y el teléfono restan realismo a la composición.
+           - [medio] Anatomía: Los dedos de la mano izquierda que sostienen el teléfono presentan deformaciones y se fusionan parcialmente con el dispositivo. (seg. 0)
+
+  Media 7.5/10 · aprobar 0 · revisar 1 · rehacer 0 · costo de revisión ~US$0.006
+  Informe con los textos sugeridos: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\calidad\informe-20261130121738.md
+  E01-P06  NO PASA LA PUERTA:
+     · El revisor dijo «revisar».
+     · Nota 7.5/10 (mínimo 8).
+The user provided project/location will take precedence over the API key from the environment variables.
+  E01-P06  MEJORABLE  7.5/10 · texto corregido guardado; para regenerarla: --hasta
+
+Modo gratis: lo pendiente necesita generar video (usa --hasta o el estudio). Fin.
+
+=== LECCIONES ACTIVAS (se aplican solas a cada toma nueva) ===
+  ✓ Veo incrusta subtítulos cuando hay diálogo (del piloto)
+  ✓ Monitores y pantallas aparecen con números, letras o interfaz (del piloto)
+  ✓ La línea del monitor se dibuja sobre la cortina, la almohada o la cara (del piloto)
+  ✓ Manos y dedos deformes o fusionados (del piloto)
+  ✓ Labios que no sincronizan o palabras inventadas (del piloto)
+  ✓ El personaje habla al vacío en lugar de a quien escucha (del piloto)
+  ✓ Parpadeos, glitches y saltos de imagen (vista 37 veces)
+  ✓ Contacto físico mal resuelto entre personajes (vista 22 veces)
+  ✓ Caminar deslizándose sin peso (vista 3 veces)
+
+=== RESUMEN ===
+  E01-P06  MEJORABLE    7.5/10 · texto corregido guardado; para regenerarla: --hasta
+  Gasto en video de este agente: ~US$0.00. Siguiente: npm run montar -- film-alfonso-genelibros-v7
+Gasto de la familia de agentes en E01: ~US$7.20 de US$5.00.

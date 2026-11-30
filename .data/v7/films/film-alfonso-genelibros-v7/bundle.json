@@ -1,0 +1,2033 @@
+{
+  "film": {
+    "id": "film-alfonso-genelibros-v7",
+    "title": "EL PRECIO DE NO CREER EN MI",
+    "premise": "\nAlfonso es un joven dominicano pobre que sueña con ser\nescritor. Laura, su novia, lo abandona por su pobreza.\nDestruido emocionalmente, Alfonso descubre GeneLibros,\nen https://gene.libroseller.com/, y escribe su primer libro:\nLos sueños que no compraste.\n\nTras meses de trabajo, publica su obra, se convierte en\nbestseller y alcanza fama internacional y riqueza.\n\nLaura pierde su vida de lujos y termina abandonada en\nlas calles. Una noche lluviosa vuelve a encontrarse\ncon Alfonso. El la ayuda, pero se despide para siempre.\n\nHistoria original de ficción y superación.\n",
+    "durationMinutes": 6,
+    "genre": "Drama romántico y superación",
+    "audience": "Público adulto general",
+    "visualStyle": "\nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+    "language": "es",
+    "aspectRatio": "16:9",
+    "budgetUsd": 0,
+    "acts": [
+      {
+        "id": "film-alfonso-genelibros-v7-act-1",
+        "filmId": "film-alfonso-genelibros-v7",
+        "order": 1,
+        "title": "La destrucción",
+        "dramaticObjective": "Pobreza y abandono emocional",
+        "sequences": [
+          {
+            "id": "film-alfonso-genelibros-v7-act-1-sequence-1",
+            "actId": "film-alfonso-genelibros-v7-act-1",
+            "order": 1,
+            "title": "Secuencia 1",
+            "objective": "",
+            "scenes": [
+              {
+                "id": "film-alfonso-genelibros-v7-scene-01",
+                "sequenceId": "film-alfonso-genelibros-v7-act-1-sequence-1",
+                "order": 1,
+                "title": "La pobreza",
+                "summary": "Alfonso cuenta sus últimas tres monedas sobre una mesa deteriorada. Una taza vieja y un pedazo de pan sobre la mesa de Alfonso. Alfonso entrega una pequeña flor a Laura en su habitación humilde. Laura contempla con frustración las paredes deterioradas de la habitación. Alfonso muestra a Laura su cuaderno de historias escritas a mano. Laura mira discretamente un mensaje en su teléfono móvil",
+                "durationSeconds": 36,
+                "timeIndex": 0,
+                "characterIds": [
+                  "film-alfonso-genelibros-v7-character-alfonso",
+                  "film-alfonso-genelibros-v7-character-laura"
+                ],
+                "narrativeGoal": "La pobreza",
+                "emotionalGoal": "Tristeza devastadora",
+                "continuityNotes": [
+                  "Mantener identidad facial de cada personaje.",
+                  "Referencias fotográficas JPG en formato 16:9.",
+                  "Un único movimiento cinematográfico por toma.",
+                  "Insertar capturas reales de GeneLibros en postproducción."
+                ],
+                "shots": [
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-01-shot-01",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-01",
+                    "order": 1,
+                    "title": "Alfonso cuenta sus últimas tres monedas sobre una mesa deteriorada",
+                    "intention": "La pobreza",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano detalle. Alfonso cuenta sus últimas tres monedas sobre una mesa deteriorada. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano detalle",
+                    "spokenText": "Eso era todo lo que me quedaba.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E01-P01.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-01-shot-02",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-01",
+                    "order": 2,
+                    "title": "Una taza vieja y un pedazo de pan sobre la mesa de Alfonso",
+                    "intention": "La pobreza",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano detalle. Una taza vieja y un pedazo de pan sobre la mesa de Alfonso. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano detalle",
+                    "spokenText": "Había días en que ni siquiera podía comer.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E01-P02.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-01-shot-03",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-01",
+                    "order": 3,
+                    "title": "Alfonso entrega una pequeña flor a Laura en su habitación humilde",
+                    "intention": "La pobreza",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Alfonso entrega una pequeña flor a Laura en su habitación humilde. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nBlusa crema, jeans azules y zapatos sencillos. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "Pero todavía tenía amor para darte.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso",
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E01-P03.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-01-shot-04",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-01",
+                    "order": 4,
+                    "title": "Laura contempla con frustración las paredes deterioradas de la habitación",
+                    "intention": "La pobreza",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Laura contempla con frustración las paredes deterioradas de la habitación. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nBlusa crema, jeans azules y zapatos sencillos. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "Estoy cansada de vivir así.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-laura",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E01-P04.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-01-shot-05",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-01",
+                    "order": 5,
+                    "title": "Alfonso muestra a Laura su cuaderno de historias escritas a mano",
+                    "intention": "La pobreza",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Alfonso muestra a Laura su cuaderno de historias escritas a mano. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nBlusa crema, jeans azules y zapatos sencillos. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "Algún día escribiré un gran libro.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso",
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E01-P05.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-01-shot-06",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-01",
+                    "order": 6,
+                    "title": "Laura mira discretamente un mensaje en su teléfono móvil",
+                    "intention": "La pobreza",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Laura mira discretamente un mensaje en su teléfono móvil. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nBlusa crema, jeans azules y zapatos sencillos. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "Yo necesito hechos, no promesas.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-laura",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E01-P06.jpg"
+                    }
+                  }
+                ],
+                "metadata": {}
+              },
+              {
+                "id": "film-alfonso-genelibros-v7-scene-02",
+                "sequenceId": "film-alfonso-genelibros-v7-act-1-sequence-1",
+                "order": 2,
+                "title": "El abandono",
+                "summary": "Laura guarda apresuradamente su ropa dentro de una maleta. Laura sostiene su maleta y mira fríamente hacia la puerta. Alfonso suplica entre lágrimas frente a la puerta abierta. Laura entra en un automóvil negro de lujo bajo la lluvia. Alfonso permanece inmóvil viendo alejarse el automóvil. Alfonso cae de rodillas dentro de su habitación y llora",
+                "durationSeconds": 36,
+                "timeIndex": 36,
+                "characterIds": [
+                  "film-alfonso-genelibros-v7-character-laura",
+                  "film-alfonso-genelibros-v7-character-alfonso"
+                ],
+                "narrativeGoal": "El abandono",
+                "emotionalGoal": "Tristeza devastadora",
+                "continuityNotes": [
+                  "Mantener identidad facial de cada personaje.",
+                  "Referencias fotográficas JPG en formato 16:9.",
+                  "Un único movimiento cinematográfico por toma.",
+                  "Insertar capturas reales de GeneLibros en postproducción."
+                ],
+                "shots": [
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-02-shot-01",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-02",
+                    "order": 1,
+                    "title": "Laura guarda apresuradamente su ropa dentro de una maleta",
+                    "intention": "El abandono",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Laura guarda apresuradamente su ropa dentro de una maleta. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nBlusa crema, jeans azules y zapatos sencillos. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "Me voy, Alfonso.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-laura",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E02-P01.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-02-shot-02",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-02",
+                    "order": 2,
+                    "title": "Laura sostiene su maleta y mira fríamente hacia la puerta",
+                    "intention": "El abandono",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Laura sostiene su maleta y mira fríamente hacia la puerta. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nBlusa crema, jeans azules y zapatos sencillos. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "No quiero seguir siendo pobre.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-laura",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E02-P02.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-02-shot-03",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-02",
+                    "order": 3,
+                    "title": "Alfonso suplica entre lágrimas frente a la puerta abierta",
+                    "intention": "El abandono",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Alfonso suplica entre lágrimas frente a la puerta abierta. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "Por favor, no me abandones ahora.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E02-P03.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-02-shot-04",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-02",
+                    "order": 4,
+                    "title": "Laura entra en un automóvil negro de lujo bajo la lluvia",
+                    "intention": "El abandono",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano general. Laura entra en un automóvil negro de lujo bajo la lluvia. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nBlusa crema, jeans azules y zapatos sencillos. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano general",
+                    "spokenText": "Perdóname. Elegí otra vida.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-laura",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E02-P04.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-02-shot-05",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-02",
+                    "order": 5,
+                    "title": "Alfonso permanece inmóvil viendo alejarse el automóvil",
+                    "intention": "El abandono",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano general. Alfonso permanece inmóvil viendo alejarse el automóvil. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano general",
+                    "spokenText": "Aquella noche te llevaste todo.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E02-P05.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-02-shot-06",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-02",
+                    "order": 6,
+                    "title": "Alfonso cae de rodillas dentro de su habitación y llora",
+                    "intention": "El abandono",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Alfonso cae de rodillas dentro de su habitación y llora. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E02-P06.jpg"
+                    }
+                  }
+                ],
+                "metadata": {}
+              },
+              {
+                "id": "film-alfonso-genelibros-v7-scene-03",
+                "sequenceId": "film-alfonso-genelibros-v7-act-1-sequence-1",
+                "order": 3,
+                "title": "La noche mas triste",
+                "summary": "Alfonso sostiene una vieja fotografía de ambos y la dobla lentamente. Alfonso sentado en una cama vacía bajo una tenue luz azul. Alfonso abre una nevera prácticamente vacía. Alfonso espera una respuesta mirando su teléfono apagado. Una lágrima cae por el rostro agotado de Alfonso. Alfonso recupera su viejo cuaderno de escritor desde una gaveta",
+                "durationSeconds": 36,
+                "timeIndex": 72,
+                "characterIds": [
+                  "film-alfonso-genelibros-v7-character-alfonso"
+                ],
+                "narrativeGoal": "La noche mas triste",
+                "emotionalGoal": "Tristeza devastadora",
+                "continuityNotes": [
+                  "Mantener identidad facial de cada personaje.",
+                  "Referencias fotográficas JPG en formato 16:9.",
+                  "Un único movimiento cinematográfico por toma.",
+                  "Insertar capturas reales de GeneLibros en postproducción."
+                ],
+                "shots": [
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-03-shot-01",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-03",
+                    "order": 1,
+                    "title": "Alfonso sostiene una vieja fotografía de ambos y la dobla lentamente",
+                    "intention": "La noche mas triste",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano detalle. Alfonso sostiene una vieja fotografía de ambos y la dobla lentamente. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano detalle",
+                    "spokenText": "Todavía guardaba nuestros recuerdos.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E03-P01.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-03-shot-02",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-03",
+                    "order": 2,
+                    "title": "Alfonso sentado en una cama vacía bajo una tenue luz azul",
+                    "intention": "La noche mas triste",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano general. Alfonso sentado en una cama vacía bajo una tenue luz azul. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano general",
+                    "spokenText": "La soledad comenzó a dormir conmigo.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E03-P02.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-03-shot-03",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-03",
+                    "order": 3,
+                    "title": "Alfonso abre una nevera prácticamente vacía",
+                    "intention": "La noche mas triste",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Alfonso abre una nevera prácticamente vacía. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E03-P03.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-03-shot-04",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-03",
+                    "order": 4,
+                    "title": "Alfonso espera una respuesta mirando su teléfono apagado",
+                    "intention": "La noche mas triste",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano detalle. Alfonso espera una respuesta mirando su teléfono apagado. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano detalle",
+                    "spokenText": "Nunca volviste a escribirme.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E03-P04.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-03-shot-05",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-03",
+                    "order": 5,
+                    "title": "Una lágrima cae por el rostro agotado de Alfonso",
+                    "intention": "La noche mas triste",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Una lágrima cae por el rostro agotado de Alfonso. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "En qué momento dejé de valer para ti.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E03-P05.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-03-shot-06",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-03",
+                    "order": 6,
+                    "title": "Alfonso recupera su viejo cuaderno de escritor desde una gaveta",
+                    "intention": "La noche mas triste",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Alfonso recupera su viejo cuaderno de escritor desde una gaveta. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Paleta azul fría, grises, tristeza profunda. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "Entonces recordé quién era.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E03-P06.jpg"
+                    }
+                  }
+                ],
+                "metadata": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "film-alfonso-genelibros-v7-act-2",
+        "filmId": "film-alfonso-genelibros-v7",
+        "order": 2,
+        "title": "El renacimiento",
+        "dramaticObjective": "Transformación mediante GeneLibros",
+        "sequences": [
+          {
+            "id": "film-alfonso-genelibros-v7-act-2-sequence-1",
+            "actId": "film-alfonso-genelibros-v7-act-2",
+            "order": 1,
+            "title": "Secuencia 2",
+            "objective": "",
+            "scenes": [
+              {
+                "id": "film-alfonso-genelibros-v7-scene-04",
+                "sequenceId": "film-alfonso-genelibros-v7-act-2-sequence-1",
+                "order": 4,
+                "title": "El descubrimiento de GeneLibros",
+                "summary": "Alfonso navega de madrugada frente a su vieja computadora. Alfonso observa la pantalla del portátil reservada para captura real de GeneLibros. La luz del portátil ilumina el rostro sorprendido de Alfonso. Alfonso escribe el título de su libro en el teclado. Alfonso crea su proyecto editorial con una pantalla preparada para insertar GeneLibros. Alfonso escribe sus primeras páginas con una pequeña expresión de esperanza",
+                "durationSeconds": 36,
+                "timeIndex": 108,
+                "characterIds": [
+                  "film-alfonso-genelibros-v7-character-alfonso"
+                ],
+                "narrativeGoal": "El descubrimiento de GeneLibros",
+                "emotionalGoal": "Esperanza y superación",
+                "continuityNotes": [
+                  "Mantener identidad facial de cada personaje.",
+                  "Referencias fotográficas JPG en formato 16:9.",
+                  "Un único movimiento cinematográfico por toma.",
+                  "Insertar capturas reales de GeneLibros en postproducción."
+                ],
+                "shots": [
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-04-shot-01",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-04",
+                    "order": 1,
+                    "title": "Alfonso navega de madrugada frente a su vieja computadora",
+                    "intention": "El descubrimiento de GeneLibros",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Alfonso navega de madrugada frente a su vieja computadora. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "Una noche encontré GeneLibros.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E04-P01.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-04-shot-02",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-04",
+                    "order": 2,
+                    "title": "Alfonso observa la pantalla del portátil reservada para captura real de GeneLibros",
+                    "intention": "El descubrimiento de GeneLibros",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano sobre hombro. Alfonso observa la pantalla del portátil reservada para captura real de GeneLibros. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano sobre hombro",
+                    "spokenText": "Entré en gene punto libroseller punto com.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E04-P02.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-04-shot-03",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-04",
+                    "order": 3,
+                    "title": "La luz del portátil ilumina el rostro sorprendido de Alfonso",
+                    "intention": "El descubrimiento de GeneLibros",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. La luz del portátil ilumina el rostro sorprendido de Alfonso. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "Tal vez todavía podía comenzar.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E04-P03.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-04-shot-04",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-04",
+                    "order": 4,
+                    "title": "Alfonso escribe el título de su libro en el teclado",
+                    "intention": "El descubrimiento de GeneLibros",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano detalle. Alfonso escribe el título de su libro en el teclado. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano detalle",
+                    "spokenText": "Los sueños que no compraste.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E04-P04.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-04-shot-05",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-04",
+                    "order": 5,
+                    "title": "Alfonso crea su proyecto editorial con una pantalla preparada para insertar GeneLibros",
+                    "intention": "El descubrimiento de GeneLibros",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano sobre hombro. Alfonso crea su proyecto editorial con una pantalla preparada para insertar GeneLibros. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano sobre hombro",
+                    "spokenText": "GeneLibros me ayudó a organizar mis ideas.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E04-P05.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-04-shot-06",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-04",
+                    "order": 6,
+                    "title": "Alfonso escribe sus primeras páginas con una pequeña expresión de esperanza",
+                    "intention": "El descubrimiento de GeneLibros",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Alfonso escribe sus primeras páginas con una pequeña expresión de esperanza. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "Por primera vez dejé de sentirme derrotado.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E04-P06.jpg"
+                    }
+                  }
+                ],
+                "metadata": {}
+              },
+              {
+                "id": "film-alfonso-genelibros-v7-scene-05",
+                "sequenceId": "film-alfonso-genelibros-v7-act-2-sequence-1",
+                "order": 5,
+                "title": "Nace un escritor",
+                "summary": "Alfonso organiza la estructura de capítulos en su computadora. Sus manos escriben junto a un cuaderno lleno de anotaciones. Alfonso revisa cuidadosamente hojas impresas de su manuscrito. Alfonso contempla un diseño de portada en su pantalla. Alfonso trabaja durante la madrugada rodeado de tazas de café. Alfonso sostiene su primer manuscrito terminado contra su pecho",
+                "durationSeconds": 36,
+                "timeIndex": 144,
+                "characterIds": [
+                  "film-alfonso-genelibros-v7-character-alfonso"
+                ],
+                "narrativeGoal": "Nace un escritor",
+                "emotionalGoal": "Esperanza y superación",
+                "continuityNotes": [
+                  "Mantener identidad facial de cada personaje.",
+                  "Referencias fotográficas JPG en formato 16:9.",
+                  "Un único movimiento cinematográfico por toma.",
+                  "Insertar capturas reales de GeneLibros en postproducción."
+                ],
+                "shots": [
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-05-shot-01",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-05",
+                    "order": 1,
+                    "title": "Alfonso organiza la estructura de capítulos en su computadora",
+                    "intention": "Nace un escritor",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano sobre hombro. Alfonso organiza la estructura de capítulos en su computadora. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano sobre hombro",
+                    "spokenText": "Comencé a construir mi historia.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E05-P01.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-05-shot-02",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-05",
+                    "order": 2,
+                    "title": "Sus manos escriben junto a un cuaderno lleno de anotaciones",
+                    "intention": "Nace un escritor",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano detalle. Sus manos escriben junto a un cuaderno lleno de anotaciones. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano detalle",
+                    "spokenText": "Cada recuerdo se convirtió en palabras.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E05-P02.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-05-shot-03",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-05",
+                    "order": 3,
+                    "title": "Alfonso revisa cuidadosamente hojas impresas de su manuscrito",
+                    "intention": "Nace un escritor",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Alfonso revisa cuidadosamente hojas impresas de su manuscrito. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "Corregí cada página una y otra vez.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E05-P03.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-05-shot-04",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-05",
+                    "order": 4,
+                    "title": "Alfonso contempla un diseño de portada en su pantalla",
+                    "intention": "Nace un escritor",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Alfonso contempla un diseño de portada en su pantalla. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "Mi sueño comenzaba a tener forma.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E05-P04.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-05-shot-05",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-05",
+                    "order": 5,
+                    "title": "Alfonso trabaja durante la madrugada rodeado de tazas de café",
+                    "intention": "Nace un escritor",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano general. Alfonso trabaja durante la madrugada rodeado de tazas de café. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano general",
+                    "spokenText": "Fueron meses de esfuerzo y desvelos.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E05-P05.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-05-shot-06",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-05",
+                    "order": 6,
+                    "title": "Alfonso sostiene su primer manuscrito terminado contra su pecho",
+                    "intention": "Nace un escritor",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Alfonso sostiene su primer manuscrito terminado contra su pecho. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "Lo logré. Escribí mi primer libro.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E05-P06.jpg"
+                    }
+                  }
+                ],
+                "metadata": {}
+              },
+              {
+                "id": "film-alfonso-genelibros-v7-scene-06",
+                "sequenceId": "film-alfonso-genelibros-v7-act-2-sequence-1",
+                "order": 6,
+                "title": "El primer bestseller",
+                "summary": "Alfonso prepara la publicación digital de su primer libro. Su teléfono vibra con la primera notificación de venta. Alfonso lee comentarios de lectores con los ojos llorosos. Alfonso graba contenido promocional de su libro en casa. Alfonso abre cajas llenas de ejemplares de su novela. Alfonso sostiene emocionado un ejemplar con una medalla dorada en la portada",
+                "durationSeconds": 36,
+                "timeIndex": 180,
+                "characterIds": [
+                  "film-alfonso-genelibros-v7-character-alfonso"
+                ],
+                "narrativeGoal": "El primer bestseller",
+                "emotionalGoal": "Esperanza y superación",
+                "continuityNotes": [
+                  "Mantener identidad facial de cada personaje.",
+                  "Referencias fotográficas JPG en formato 16:9.",
+                  "Un único movimiento cinematográfico por toma.",
+                  "Insertar capturas reales de GeneLibros en postproducción."
+                ],
+                "shots": [
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-06-shot-01",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-06",
+                    "order": 1,
+                    "title": "Alfonso prepara la publicación digital de su primer libro",
+                    "intention": "El primer bestseller",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano sobre hombro. Alfonso prepara la publicación digital de su primer libro. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano sobre hombro",
+                    "spokenText": "Finalmente decidí publicarlo.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E06-P01.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-06-shot-02",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-06",
+                    "order": 2,
+                    "title": "Su teléfono vibra con la primera notificación de venta",
+                    "intention": "El primer bestseller",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano detalle. Su teléfono vibra con la primera notificación de venta. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano detalle",
+                    "spokenText": "Alguien compró mi libro.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E06-P02.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-06-shot-03",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-06",
+                    "order": 3,
+                    "title": "Alfonso lee comentarios de lectores con los ojos llorosos",
+                    "intention": "El primer bestseller",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Alfonso lee comentarios de lectores con los ojos llorosos. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "Personas desconocidas creyeron en mí.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E06-P03.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-06-shot-04",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-06",
+                    "order": 4,
+                    "title": "Alfonso graba contenido promocional de su libro en casa",
+                    "intention": "El primer bestseller",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Alfonso graba contenido promocional de su libro en casa. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "Seguí trabajando para llegar a más lectores.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E06-P04.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-06-shot-05",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-06",
+                    "order": 5,
+                    "title": "Alfonso abre cajas llenas de ejemplares de su novela",
+                    "intention": "El primer bestseller",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano general. Alfonso abre cajas llenas de ejemplares de su novela. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano general",
+                    "spokenText": "Mi historia comenzó a viajar.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E06-P05.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-06-shot-06",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-06",
+                    "order": 6,
+                    "title": "Alfonso sostiene emocionado un ejemplar con una medalla dorada en la portada",
+                    "intention": "El primer bestseller",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Alfonso sostiene emocionado un ejemplar con una medalla dorada en la portada. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nCamisa azul desgastada, pantalón oscuro sencillo. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "Mi primer libro se convirtió en bestseller.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E06-P06.jpg"
+                    }
+                  }
+                ],
+                "metadata": {}
+              },
+              {
+                "id": "film-alfonso-genelibros-v7-scene-07",
+                "sequenceId": "film-alfonso-genelibros-v7-act-2-sequence-1",
+                "order": 7,
+                "title": "De pobre a millonario",
+                "summary": "Alfonso participa en una entrevista en un estudio profesional. Alfonso firma ejemplares ante una fila de lectores adultos. Alfonso firma un importante contrato editorial en una oficina elegante. Alfonso recibe un reconocimiento durante una feria internacional del libro. Alfonso contempla la ciudad desde su nuevo apartamento de lujo. Alfonso sostiene su antiguo cuaderno desgastado",
+                "durationSeconds": 36,
+                "timeIndex": 216,
+                "characterIds": [
+                  "film-alfonso-genelibros-v7-character-alfonso"
+                ],
+                "narrativeGoal": "De pobre a millonario",
+                "emotionalGoal": "Esperanza y superación",
+                "continuityNotes": [
+                  "Mantener identidad facial de cada personaje.",
+                  "Referencias fotográficas JPG en formato 16:9.",
+                  "Un único movimiento cinematográfico por toma.",
+                  "Insertar capturas reales de GeneLibros en postproducción."
+                ],
+                "shots": [
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-07-shot-01",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-07",
+                    "order": 1,
+                    "title": "Alfonso participa en una entrevista en un estudio profesional",
+                    "intention": "De pobre a millonario",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Alfonso participa en una entrevista en un estudio profesional. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "GeneLibros me ayudó a transformar mi dolor.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E07-P01.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-07-shot-02",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-07",
+                    "order": 2,
+                    "title": "Alfonso firma ejemplares ante una fila de lectores adultos",
+                    "intention": "De pobre a millonario",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano general. Alfonso firma ejemplares ante una fila de lectores adultos. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano general",
+                    "spokenText": "Ahora mi historia pertenece a miles de personas.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E07-P02.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-07-shot-03",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-07",
+                    "order": 3,
+                    "title": "Alfonso firma un importante contrato editorial en una oficina elegante",
+                    "intention": "De pobre a millonario",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano detalle. Alfonso firma un importante contrato editorial en una oficina elegante. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano detalle",
+                    "spokenText": "",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E07-P03.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-07-shot-04",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-07",
+                    "order": 4,
+                    "title": "Alfonso recibe un reconocimiento durante una feria internacional del libro",
+                    "intention": "De pobre a millonario",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Alfonso recibe un reconocimiento durante una feria internacional del libro. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E07-P04.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-07-shot-05",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-07",
+                    "order": 5,
+                    "title": "Alfonso contempla la ciudad desde su nuevo apartamento de lujo",
+                    "intention": "De pobre a millonario",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano general. Alfonso contempla la ciudad desde su nuevo apartamento de lujo. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano general",
+                    "spokenText": "Mi vida había cambiado para siempre.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E07-P05.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-07-shot-06",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-07",
+                    "order": 6,
+                    "title": "Alfonso sostiene su antiguo cuaderno desgastado",
+                    "intention": "De pobre a millonario",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Alfonso sostiene su antiguo cuaderno desgastado. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. Luz ámbar y dorada, esperanza y transformación. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "Pero nunca olvidé de dónde venía.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E07-P06.jpg"
+                    }
+                  }
+                ],
+                "metadata": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "film-alfonso-genelibros-v7-act-3",
+        "filmId": "film-alfonso-genelibros-v7",
+        "order": 3,
+        "title": "El arrepentimiento",
+        "dramaticObjective": "Éxito, arrepentimiento y despedida",
+        "sequences": [
+          {
+            "id": "film-alfonso-genelibros-v7-act-3-sequence-1",
+            "actId": "film-alfonso-genelibros-v7-act-3",
+            "order": 1,
+            "title": "Secuencia 3",
+            "objective": "",
+            "scenes": [
+              {
+                "id": "film-alfonso-genelibros-v7-scene-08",
+                "sequenceId": "film-alfonso-genelibros-v7-act-3-sequence-1",
+                "order": 8,
+                "title": "La caida de Laura",
+                "summary": "Laura permanece en la entrada de una casa lujosa mientras la puerta se cierra. Laura llora frente a la puerta cerrada. Laura está sola en un banco público junto a su maleta. Laura observa una exhibición de libros de Alfonso en una librería. Laura contempla sorprendida un cartel promocional con el retrato de Alfonso. Laura camina desamparada por una calle dominicana bajo la lluvia",
+                "durationSeconds": 36,
+                "timeIndex": 252,
+                "characterIds": [
+                  "film-alfonso-genelibros-v7-character-laura"
+                ],
+                "narrativeGoal": "La caida de Laura",
+                "emotionalGoal": "Arrepentimiento y despedida dolorosa",
+                "continuityNotes": [
+                  "Mantener identidad facial de cada personaje.",
+                  "Referencias fotográficas JPG en formato 16:9.",
+                  "Un único movimiento cinematográfico por toma.",
+                  "Insertar capturas reales de GeneLibros en postproducción."
+                ],
+                "shots": [
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-08-shot-01",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-08",
+                    "order": 1,
+                    "title": "Laura permanece en la entrada de una casa lujosa mientras la puerta se cierra",
+                    "intention": "La caida de Laura",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Laura permanece en la entrada de una casa lujosa mientras la puerta se cierra. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nRopa deteriorada, cabello desordenado y aspecto cansado. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "Ahora también me abandonaron a mí.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-laura",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E08-P01.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-08-shot-02",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-08",
+                    "order": 2,
+                    "title": "Laura llora frente a la puerta cerrada",
+                    "intention": "La caida de Laura",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Laura llora frente a la puerta cerrada. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nRopa deteriorada, cabello desordenado y aspecto cansado. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E08-P02.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-08-shot-03",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-08",
+                    "order": 3,
+                    "title": "Laura está sola en un banco público junto a su maleta",
+                    "intention": "La caida de Laura",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano general. Laura está sola en un banco público junto a su maleta. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nRopa deteriorada, cabello desordenado y aspecto cansado. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano general",
+                    "spokenText": "Perdí todo lo que había elegido.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-laura",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E08-P03.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-08-shot-04",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-08",
+                    "order": 4,
+                    "title": "Laura observa una exhibición de libros de Alfonso en una librería",
+                    "intention": "La caida de Laura",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano sobre hombro. Laura observa una exhibición de libros de Alfonso en una librería. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nRopa deteriorada, cabello desordenado y aspecto cansado. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano sobre hombro",
+                    "spokenText": "Ese libro era de Alfonso.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-laura",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E08-P04.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-08-shot-05",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-08",
+                    "order": 5,
+                    "title": "Laura contempla sorprendida un cartel promocional con el retrato de Alfonso",
+                    "intention": "La caida de Laura",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Laura contempla sorprendida un cartel promocional con el retrato de Alfonso. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nRopa deteriorada, cabello desordenado y aspecto cansado. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "No podía creerlo.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-laura",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E08-P05.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-08-shot-06",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-08",
+                    "order": 6,
+                    "title": "Laura camina desamparada por una calle dominicana bajo la lluvia",
+                    "intention": "La caida de Laura",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano general. Laura camina desamparada por una calle dominicana bajo la lluvia. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nRopa deteriorada, cabello desordenado y aspecto cansado. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano general",
+                    "spokenText": "Ojalá hubiera creído en ti.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-laura",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E08-P06.jpg"
+                    }
+                  }
+                ],
+                "metadata": {}
+              },
+              {
+                "id": "film-alfonso-genelibros-v7-scene-09",
+                "sequenceId": "film-alfonso-genelibros-v7-act-3-sequence-1",
+                "order": 9,
+                "title": "El reencuentro",
+                "summary": "Alfonso sale de un evento editorial nocturno vestido de traje elegante. Alfonso y Laura se encuentran frente a frente bajo la lluvia. Laura mira a Alfonso desesperada con lágrimas en el rostro. Alfonso mira a Laura con una profunda tristeza contenida. Laura extiende su mano hacia Alfonso. Alfonso entrega a Laura un paraguas y ayuda económica",
+                "durationSeconds": 36,
+                "timeIndex": 288,
+                "characterIds": [
+                  "film-alfonso-genelibros-v7-character-alfonso",
+                  "film-alfonso-genelibros-v7-character-laura"
+                ],
+                "narrativeGoal": "El reencuentro",
+                "emotionalGoal": "Arrepentimiento y despedida dolorosa",
+                "continuityNotes": [
+                  "Mantener identidad facial de cada personaje.",
+                  "Referencias fotográficas JPG en formato 16:9.",
+                  "Un único movimiento cinematográfico por toma.",
+                  "Insertar capturas reales de GeneLibros en postproducción."
+                ],
+                "shots": [
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-09-shot-01",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-09",
+                    "order": 1,
+                    "title": "Alfonso sale de un evento editorial nocturno vestido de traje elegante",
+                    "intention": "El reencuentro",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano general. Alfonso sale de un evento editorial nocturno vestido de traje elegante. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano general",
+                    "spokenText": "",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E09-P01.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-09-shot-02",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-09",
+                    "order": 2,
+                    "title": "Alfonso y Laura se encuentran frente a frente bajo la lluvia",
+                    "intention": "El reencuentro",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano a dos. Alfonso y Laura se encuentran frente a frente bajo la lluvia. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nRopa deteriorada, cabello desordenado y aspecto cansado. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano a dos",
+                    "spokenText": "",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso",
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E09-P02.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-09-shot-03",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-09",
+                    "order": 3,
+                    "title": "Laura mira a Alfonso desesperada con lágrimas en el rostro",
+                    "intention": "El reencuentro",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Laura mira a Alfonso desesperada con lágrimas en el rostro. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nRopa deteriorada, cabello desordenado y aspecto cansado. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "Alfonso, perdóname por favor.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-laura",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E09-P03.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-09-shot-04",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-09",
+                    "order": 4,
+                    "title": "Alfonso mira a Laura con una profunda tristeza contenida",
+                    "intention": "El reencuentro",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Alfonso mira a Laura con una profunda tristeza contenida. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "Yo te amaba de verdad.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E09-P04.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-09-shot-05",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-09",
+                    "order": 5,
+                    "title": "Laura extiende su mano hacia Alfonso",
+                    "intention": "El reencuentro",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Laura extiende su mano hacia Alfonso. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nRopa deteriorada, cabello desordenado y aspecto cansado. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "Podemos empezar de nuevo.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-laura",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E09-P05.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-09-shot-06",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-09",
+                    "order": 6,
+                    "title": "Alfonso entrega a Laura un paraguas y ayuda económica",
+                    "intention": "El reencuentro",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Alfonso entrega a Laura un paraguas y ayuda económica. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nRopa deteriorada, cabello desordenado y aspecto cansado. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "Te ayudaré, pero no volveré contigo.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso",
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E09-P06.jpg"
+                    }
+                  }
+                ],
+                "metadata": {}
+              },
+              {
+                "id": "film-alfonso-genelibros-v7-scene-10",
+                "sequenceId": "film-alfonso-genelibros-v7-act-3-sequence-1",
+                "order": 10,
+                "title": "El precio de no creer",
+                "summary": "Alfonso mira a Laura por última vez bajo la lluvia. Alfonso se despide con tristeza junto a la acera. Laura llora desconsoladamente sentada en la acera. Alfonso se aleja lentamente sin mirar atrás. El bestseller de Alfonso descansa junto a su viejo cuaderno. Libro protagonista sobre una mesa oscura con espacio para cierre de GeneLibros",
+                "durationSeconds": 36,
+                "timeIndex": 324,
+                "characterIds": [
+                  "film-alfonso-genelibros-v7-character-alfonso",
+                  "film-alfonso-genelibros-v7-character-laura"
+                ],
+                "narrativeGoal": "El precio de no creer",
+                "emotionalGoal": "Arrepentimiento y despedida dolorosa",
+                "continuityNotes": [
+                  "Mantener identidad facial de cada personaje.",
+                  "Referencias fotográficas JPG en formato 16:9.",
+                  "Un único movimiento cinematográfico por toma.",
+                  "Insertar capturas reales de GeneLibros en postproducción."
+                ],
+                "shots": [
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-10-shot-01",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-10",
+                    "order": 1,
+                    "title": "Alfonso mira a Laura por última vez bajo la lluvia",
+                    "intention": "El precio de no creer",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Alfonso mira a Laura por última vez bajo la lluvia. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "Cuando no tenía nada te ofrecí todo lo que era.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E10-P01.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-10-shot-02",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-10",
+                    "order": 2,
+                    "title": "Alfonso se despide con tristeza junto a la acera",
+                    "intention": "El precio de no creer",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano medio. Alfonso se despide con tristeza junto a la acera. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano medio",
+                    "spokenText": "Hoy tengo todo lo que querías.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E10-P02.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-10-shot-03",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-10",
+                    "order": 3,
+                    "title": "Laura llora desconsoladamente sentada en la acera",
+                    "intention": "El precio de no creer",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Primer plano. Laura llora desconsoladamente sentada en la acera. \nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\nRopa deteriorada, cabello desordenado y aspecto cansado. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Primer plano",
+                    "spokenText": "Pero ya no soy tuyo.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-laura"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E10-P03.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-10-shot-04",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-10",
+                    "order": 4,
+                    "title": "Alfonso se aleja lentamente sin mirar atrás",
+                    "intention": "El precio de no creer",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano general. Alfonso se aleja lentamente sin mirar atrás. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano general",
+                    "spokenText": "",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E10-P04.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-10-shot-05",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-10",
+                    "order": 5,
+                    "title": "El bestseller de Alfonso descansa junto a su viejo cuaderno",
+                    "intention": "El precio de no creer",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano detalle. El bestseller de Alfonso descansa junto a su viejo cuaderno. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano detalle",
+                    "spokenText": "Mi dolor se convirtió en mi historia.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E10-P05.jpg"
+                    }
+                  },
+                  {
+                    "id": "film-alfonso-genelibros-v7-scene-10-shot-06",
+                    "sceneId": "film-alfonso-genelibros-v7-scene-10",
+                    "order": 6,
+                    "title": "Libro protagonista sobre una mesa oscura con espacio para cierre de GeneLibros",
+                    "intention": "El precio de no creer",
+                    "durationSeconds": 6,
+                    "visualPrompt": "Plano fijo. Libro protagonista sobre una mesa oscura con espacio para cierre de GeneLibros. \nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\nTraje azul marino elegante, camisa blanca. Lluvia, sombras profundas y melancolía nocturna. \nFotografía cinematográfica fotorrealista, drama dominicano,\n16:9, iluminación volumétrica natural, lente anamórfica,\ntexturas realistas, profundidad de campo cinematográfica,\nmovimientos suaves, una sola acción continua, sin cortes.\nBocas cerradas, voces añadidas posteriormente.\nSin subtítulos, marcas de agua ni texto generado.\n",
+                    "camera": "Plano fijo",
+                    "spokenText": "GeneLibros. Tu historia todavía no ha terminado.",
+                    "speakerId": "film-alfonso-genelibros-v7-character-alfonso",
+                    "characterIds": [
+                      "film-alfonso-genelibros-v7-character-alfonso"
+                    ],
+                    "characterStateIds": {},
+                    "strategy": "cinematic-video-candidate",
+                    "takes": [],
+                    "metadata": {
+                      "curatedPrompt": true,
+                      "voiceOver": true,
+                      "onCameraDialogue": false,
+                      "lipsyncStatus": "not-needed",
+                      "providerCalls": 0,
+                      "photoFilename": "E10-P06.jpg"
+                    }
+                  }
+                ],
+                "metadata": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "characters": [
+      {
+        "id": "film-alfonso-genelibros-v7-character-alfonso",
+        "filmId": "film-alfonso-genelibros-v7",
+        "name": "Alfonso",
+        "role": "Protagonista",
+        "age": 26,
+        "appearance": "\nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\n",
+        "personality": "Masculina dominicana, joven, profunda, triste y contenida.",
+        "identityLock": "\nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\n",
+        "immutableTraits": [
+          "\nAlfonso, dominicano de 26 años, piel morena,\ncabello negro rizado corto, barba ligera,\nojos marrones profundos, complexión delgada.\nMantener exactamente la misma identidad facial.\n"
+        ],
+        "voiceProfileId": "film-alfonso-genelibros-v7-voice-alfonso",
+        "metadata": {
+          "canonicalImageApproved": false,
+          "castingStatus": "pending"
+        }
+      },
+      {
+        "id": "film-alfonso-genelibros-v7-character-laura",
+        "filmId": "film-alfonso-genelibros-v7",
+        "name": "Laura",
+        "role": "Exnovia de Alfonso",
+        "age": 25,
+        "appearance": "\nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\n",
+        "personality": "Femenina dominicana, joven, fría al inicio y arrepentida al final.",
+        "identityLock": "\nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\n",
+        "immutableTraits": [
+          "\nLaura, dominicana de 25 años, piel canela clara,\ncabello castaño oscuro ondulado hasta los hombros,\nojos marrones, facciones delicadas.\nMantener exactamente la misma identidad facial.\n"
+        ],
+        "voiceProfileId": "film-alfonso-genelibros-v7-voice-laura",
+        "metadata": {
+          "canonicalImageApproved": false,
+          "castingStatus": "pending"
+        }
+      }
+    ],
+    "createdAt": "2026-11-30T07:23:31.686Z",
+    "updatedAt": "2026-11-30T07:23:31.686Z",
+    "metadata": {
+      "storyTreatmentApproved": true,
+      "copyrightStatus": "original-fiction",
+      "productionMode": "PREPRODUCTION_ONLY",
+      "locationalSetting": "República Dominicana",
+      "brands": [
+        "GeneLibros",
+        "LibroSeller"
+      ],
+      "brandUrl": "https://gene.libroseller.com/",
+      "bookTitle": "Los sueños que no compraste",
+      "brandPolicy": "Capturas reales y logotipos en postproducción.",
+      "musicPrompt": "Piano melancólico a 62 BPM, violonchelo, cuerdas suaves y silencios dramáticos. Sin voces.",
+      "moneySpentUsd": 0
+    }
+  },
+  "assets": [],
+  "voiceProfiles": [
+    {
+      "id": "film-alfonso-genelibros-v7-voice-alfonso",
+      "characterId": "film-alfonso-genelibros-v7-character-alfonso",
+      "provider": "unassigned",
+      "language": "es-DO",
+      "accent": "dominicano",
+      "ageProfile": "26",
+      "timbre": "Masculina dominicana, joven, profunda, triste y contenida.",
+      "speed": 1,
+      "emotionPresets": {},
+      "pronunciationDictionary": {},
+      "voiceVersion": 1,
+      "rightsStatus": "unknown",
+      "approved": false
+    },
+    {
+      "id": "film-alfonso-genelibros-v7-voice-laura",
+      "characterId": "film-alfonso-genelibros-v7-character-laura",
+      "provider": "unassigned",
+      "language": "es-DO",
+      "accent": "dominicano",
+      "ageProfile": "25",
+      "timbre": "Femenina dominicana, joven, fría al inicio y arrepentida al final.",
+      "speed": 1,
+      "emotionPresets": {},
+      "pronunciationDictionary": {},
+      "voiceVersion": 1,
+      "rightsStatus": "unknown",
+      "approved": false
+    }
+  ],
+  "creationInput": {
+    "title": "EL PRECIO DE NO CREER EN MI",
+    "story": "Alfonso es un joven dominicano pobre que sueña con ser\nescritor. Laura, su novia, lo abandona por su pobreza.\nDestruido emocionalmente, Alfonso descubre GeneLibros,\nen https://gene.libroseller.com/, y escribe su primer libro:\nLos sueños que no compraste.\n\nTras meses de trabajo, publica su obra, se convierte en\nbestseller y alcanza fama internacional y riqueza.\n\nLaura pierde su vida de lujos y termina abandonada en\nlas calles. Una noche lluviosa vuelve a encontrarse\ncon Alfonso. El la ayuda, pero se despide para siempre.\n\nHistoria original de ficción y superación.",
+    "durationMinutes": 6,
+    "genre": "Drama romántico y superación",
+    "aspectRatio": "16:9",
+    "language": "es",
+    "budgetUsd": 0,
+    "quality": "cine"
+  },
+  "workflow": {
+    "stages": [
+      {
+        "id": "project",
+        "label": "Proyecto",
+        "status": "approved",
+        "notes": [],
+        "updatedAt": "2026-11-30T07:23:31.686Z"
+      },
+      {
+        "id": "story",
+        "label": "Historia y guion",
+        "status": "ready",
+        "notes": [],
+        "updatedAt": "2026-11-30T07:23:31.686Z"
+      },
+      {
+        "id": "casting",
+        "label": "Selección de personajes",
+        "status": "pending",
+        "notes": [],
+        "updatedAt": "2026-11-30T07:23:31.686Z"
+      },
+      {
+        "id": "voices",
+        "label": "Voces / Voice DNA",
+        "status": "pending",
+        "notes": [],
+        "updatedAt": "2026-11-30T07:23:31.686Z"
+      },
+      {
+        "id": "music",
+        "label": "Banda sonora",
+        "status": "pending",
+        "notes": [],
+        "updatedAt": "2026-11-30T07:23:31.686Z"
+      },
+      {
+        "id": "continuity",
+        "label": "Continuidad",
+        "status": "pending",
+        "notes": [],
+        "updatedAt": "2026-11-30T07:23:31.686Z"
+      },
+      {
+        "id": "production",
+        "label": "Producción de video",
+        "status": "pending",
+        "notes": [],
+        "updatedAt": "2026-11-30T07:23:31.686Z"
+      },
+      {
+        "id": "qa",
+        "label": "QA y reparación",
+        "status": "pending",
+        "notes": [],
+        "updatedAt": "2026-11-30T07:23:31.686Z"
+      },
+      {
+        "id": "post",
+        "label": "Postproducción",
+        "status": "pending",
+        "notes": [],
+        "updatedAt": "2026-11-30T07:23:31.686Z"
+      },
+      {
+        "id": "master",
+        "label": "Master final",
+        "status": "pending",
+        "notes": [],
+        "updatedAt": "2026-11-30T07:23:31.686Z"
+      }
+    ]
+  },
+  "savedAt": "2026-11-30T07:23:31.823Z"
+}

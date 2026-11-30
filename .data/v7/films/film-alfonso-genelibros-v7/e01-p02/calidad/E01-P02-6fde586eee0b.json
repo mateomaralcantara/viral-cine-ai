@@ -1,0 +1,31 @@
+{
+  "puntuacion": 7,
+  "coincideConGuion": 6,
+  "identidad": 10,
+  "textoEnPantalla": false,
+  "bocasHablando": false,
+  "problemas": [
+    {
+      "tipo": "Encuadre",
+      "gravedad": "medio",
+      "descripcion": "El guion solicita un plano detalle de la taza y el pan, pero el video muestra un plano medio de Alfonso.",
+      "segundo": 0
+    },
+    {
+      "tipo": "Composición",
+      "gravedad": "leve",
+      "descripcion": "Las manos de Alfonso aparecen en el plano a pesar de que el guion pedía que estuvieran fuera del primer plano.",
+      "segundo": 0
+    }
+  ],
+  "veredicto": "revisar",
+  "motivo": "Aunque la calidad visual y la identidad del personaje son excelentes, el encuadre no respeta el 'plano detalle' solicitado ni la instrucción de mantener las manos fuera del primer plano.",
+  "promptSugerido": "",
+  "model": "gemini-3-flash-preview",
+  "inputTokens": 1722,
+  "outputTokens": 2200,
+  "costUsd": 0.007461,
+  "label": "E01-P02",
+  "videoSha256": "6fde586eee0b256c1bc32705771eb49a78a5cab601fb85a4f0c8f31c26a00650",
+  "reviewedAt": "2026-11-30T07:46:59.850Z"
+}

@@ -1,0 +1,31 @@
+{
+  "puntuacion": 5,
+  "coincideConGuion": 10,
+  "identidad": 10,
+  "textoEnPantalla": false,
+  "bocasHablando": false,
+  "problemas": [
+    {
+      "tipo": "animación",
+      "gravedad": "critico",
+      "descripcion": "Las páginas del cuaderno sufren de flickering intenso y se deforman de manera poco natural al ser pasadas.",
+      "segundo": 1
+    },
+    {
+      "tipo": "anatomía",
+      "gravedad": "medio",
+      "descripcion": "Los dedos de Alfonso muestran inestabilidad y ligeras deformaciones al interactuar con el papel.",
+      "segundo": 2
+    }
+  ],
+  "veredicto": "rehacer",
+  "motivo": "Aunque la estética y los personajes son correctos, el movimiento del cuaderno es defectuoso; las páginas parpadean y cambian de forma de manera irreal, lo cual es un fallo técnico grave para una producción cinematográfica.",
+  "promptSugerido": "Plano medio. Alfonso muestra a Laura su cuaderno de historias escritas a mano. Alfonso, dominicano de 26 años, piel morena, cabello negro rizado corto, barba ligera, ojos marrones profundos, complexión delgada. Camisa azul desgastada, pantalón oscuro sencillo. Laura, dominicana de 25 años, piel canela clara, cabello castaño oscuro ondulado hasta los hombros, ojos marrones, facciones delicadas. Blusa crema, jeans azules. Alfonso sostiene el cuaderno abierto y pasa una página con un movimiento fluido, lento y natural. Paleta azul fría, grises, tristeza profunda. Fotografía cinematográfica fotorrealista, drama dominicano, 16:9, iluminación volumétrica natural, lente anamórfica, texturas realistas, profundidad de campo cinematográfica, movimientos suaves, una sola acción continua, sin cortes. Bocas cerradas. Sin subtítulos, marcas de agua ni texto generado.",
+  "model": "gemini-3-flash-preview",
+  "inputTokens": 1797,
+  "outputTokens": 2444,
+  "costUsd": 0.0082305,
+  "label": "E01-P05",
+  "videoSha256": "d2eecc1aeeed4f921ebaf321bfd5e286c8f7188292d8cb44dde6a6735de3d9b5",
+  "reviewedAt": "2026-11-30T07:50:52.487Z"
+}

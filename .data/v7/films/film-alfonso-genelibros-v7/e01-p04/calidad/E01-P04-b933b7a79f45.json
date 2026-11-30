@@ -1,0 +1,18 @@
+{
+  "puntuacion": 9.5,
+  "coincideConGuion": 10,
+  "identidad": 10,
+  "textoEnPantalla": false,
+  "bocasHablando": false,
+  "problemas": [],
+  "veredicto": "aprobar",
+  "motivo": "La toma es de una calidad cinematográfica excepcional. El personaje de Laura coincide plenamente con la descripción física (etnia, cabello, ojos y vestuario). La atmósfera de tristeza y frustración se logra mediante una excelente iluminación volumétrica y una paleta de colores fríos. No se detectan problemas de anatomía, texto en pantalla ni movimientos labiales, cumpliendo estrictamente con todas las reglas de producción.",
+  "promptSugerido": "",
+  "model": "gemini-3-flash-preview",
+  "inputTokens": 1676,
+  "outputTokens": 1735,
+  "costUsd": 0.006043,
+  "label": "E01-P04",
+  "videoSha256": "b933b7a79f4597f3dd3279c16ae886a3f68ab20026316d78db8f36a92f5f0800",
+  "reviewedAt": "2026-11-30T07:50:29.792Z"
+}

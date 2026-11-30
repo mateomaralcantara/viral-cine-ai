@@ -1,0 +1,31 @@
+{
+  "puntuacion": 7.5,
+  "coincideConGuion": 10,
+  "identidad": 10,
+  "textoEnPantalla": false,
+  "bocasHablando": false,
+  "problemas": [
+    {
+      "tipo": "Anatomía",
+      "gravedad": "medio",
+      "descripcion": "Los dedos de la mano izquierda que sostienen el teléfono presentan deformaciones y se fusionan parcialmente con el dispositivo.",
+      "segundo": 0
+    },
+    {
+      "tipo": "Objetos",
+      "gravedad": "leve",
+      "descripcion": "El teléfono móvil muestra una ligera inestabilidad en su forma geométrica durante el plano.",
+      "segundo": 0
+    }
+  ],
+  "veredicto": "revisar",
+  "motivo": "La toma es excelente en términos de atmósfera, iluminación y fidelidad al personaje, pero los artefactos visuales en las manos y el teléfono restan realismo a la composición.",
+  "promptSugerido": "",
+  "model": "gemini-3-flash-preview",
+  "inputTokens": 1673,
+  "outputTokens": 1664,
+  "costUsd": 0.0058285,
+  "label": "E01-P06",
+  "videoSha256": "fdbf84b2bfec14d10d89d1f7e386ba865b802f422a49f3210eb3b9e9f5879883",
+  "reviewedAt": "2026-11-30T12:17:38.845Z"
+}

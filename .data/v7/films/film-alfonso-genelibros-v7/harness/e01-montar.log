@@ -1,0 +1,10 @@
+  [0:00] OK E01-P01 (Veo) (reparada)  6.0 s  SIN VOZ
+  [0:05] OK E01-P02 (Veo) (reparada)  6.0 s  SIN VOZ
+  [0:11] OK E01-P03 (Veo) (reparada)  6.0 s  SIN VOZ
+  [0:17] OK E01-P04 (Veo)  6.0 s  SIN VOZ
+  [0:23] OK E01-P05 (Veo) (reparada)  6.0 s  SIN VOZ
+  [0:29] OK E01-P06 (Veo) (reparada)  6.0 s  SIN VOZ
+
+PELÍCULA LISTA: 6 partes, 36 s (0.6 min), sin música.
+Archivo: C:\Users\martin\Desktop\VSC\BestS\viral-cine-v7-cinema-core\.data\v7\films\film-alfonso-genelibros-v7\final\avance-E01-20261130125405.mp4
+Sin voz todavía: E01-P01, E01-P02, E01-P03, E01-P04, E01-P05, E01-P06  ->  npm run voces -- film-alfonso-genelibros-v7 --generar

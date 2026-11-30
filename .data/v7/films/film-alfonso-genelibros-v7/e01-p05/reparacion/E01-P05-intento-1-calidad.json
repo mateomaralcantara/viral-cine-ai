@@ -1,0 +1,22 @@
+{
+  "puntuacion": 4,
+  "coincideConGuion": 10,
+  "identidad": 9,
+  "textoEnPantalla": false,
+  "bocasHablando": false,
+  "problemas": [
+    {
+      "tipo": "anatomía y movimiento",
+      "gravedad": "critico",
+      "descripcion": "Las manos de Alfonso se deforman significativamente al pasar las páginas del cuaderno; los dedos se fusionan con el papel y presentan movimientos erráticos y parpadeos visuales.",
+      "segundo": 1
+    }
+  ],
+  "veredicto": "rehacer",
+  "motivo": "Aunque la estética y la identidad de los personajes son correctas, la interacción física con el cuaderno presenta fallos anatómicos y de animación críticos que invalidan la toma para un estándar profesional.",
+  "promptSugerido": "Plano medio de Alfonso y Laura sentados juntos. Alfonso, hombre dominicano de 26 años, piel morena, barba ligera, sostiene un cuaderno de historias y pasa las páginas con un movimiento lento y natural. Laura, mujer dominicana de 25 años, piel canela y cabello castaño ondulado, mira el cuaderno con atención. Iluminación volumétrica natural, atmósfera de drama íntimo, paleta de colores fríos. Las manos deben estar perfectamente definidas y el movimiento del papel debe ser fluido y realista. Bocas cerradas, sin texto en pantalla, calidad cinematográfica 16:9.",
+  "model": "gemini-3-flash-preview",
+  "inputTokens": 1797,
+  "outputTokens": 1099,
+  "costUsd": 0.0041955
+}

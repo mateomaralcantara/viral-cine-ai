@@ -1,0 +1,25 @@
+{
+  "puntuacion": 7.5,
+  "coincideConGuion": 7,
+  "identidad": 10,
+  "textoEnPantalla": false,
+  "bocasHablando": false,
+  "problemas": [
+    {
+      "tipo": "Ausencia de elementos",
+      "gravedad": "medio",
+      "descripcion": "Las tres monedas mencionadas en el guion no son visibles sobre la mesa, lo que invalida la accion de contar descrita en el texto.",
+      "segundo": 0
+    }
+  ],
+  "veredicto": "revisar",
+  "motivo": "La calidad cinematografica y la fidelidad a la identidad de Alfonso son excelentes. Sin embargo, el elemento narrativo clave (las monedas) no aparece en el encuadre, lo que genera una desconexion con el guion tecnico.",
+  "promptSugerido": "",
+  "model": "gemini-3-flash-preview",
+  "inputTokens": 1688,
+  "outputTokens": 2710,
+  "costUsd": 0.008974,
+  "label": "E01-P01",
+  "videoSha256": "f4000a7cceb452571f4b3b06153e76f88d55bb14e6760760324e76b2bf64c194",
+  "reviewedAt": "2026-11-30T07:49:56.947Z"
+}

@@ -1,0 +1,22 @@
+{
+  "puntuacion": 9,
+  "coincideConGuion": 9,
+  "identidad": 10,
+  "textoEnPantalla": false,
+  "bocasHablando": false,
+  "problemas": [
+    {
+      "tipo": "Ausencia de elementos descriptivos",
+      "gravedad": "leve",
+      "descripcion": "Las tres monedas mencionadas en el guion no son visibles en el encuadre, aunque se respeta la restricción de centrar la toma en rostro y hombros.",
+      "segundo": 0
+    }
+  ],
+  "veredicto": "aprobar",
+  "motivo": "La toma captura perfectamente la atmósfera melancólica y la paleta de colores solicitada. La identidad del personaje coincide con la descripción y la calidad técnica es cinematográfica, con un movimiento de cámara suave y sin deformaciones. La ausencia de las monedas es un detalle menor dado que el encuadre prioriza el rostro.",
+  "promptSugerido": "",
+  "model": "gemini-3-flash-preview",
+  "inputTokens": 1688,
+  "outputTokens": 2522,
+  "costUsd": 0.00841
+}

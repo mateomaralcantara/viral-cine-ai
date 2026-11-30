@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "provider": "veo",
+  "filmId": "film-alfonso-genelibros-v7",
+  "shotId": "E01-P02",
+  "sceneLabel": "E01",
+  "model": "veo-3.1-fast-generate-001",
+  "platform": "vertex",
+  "mode": "image-to-video",
+  "durationSeconds": 6,
+  "estimatedUsd": 0.9,
+  "revisionId": "v20261130074506728-4491e2a6-fa22-4c5f-b649-fb8210cc385a",
+  "promptHash": "f005e91edc491ea3fe7107431f7b438d4121e0055b44b4df115276310a21f1cb",
+  "referenceSha256": "886ccf912011f00e1776c58b63317e697c1da17195c4c32968a9468ea0c8b139",
+  "status": "review-required",
+  "createdAt": "2026-11-30T07:45:41.061Z",
+  "updatedAt": "2026-11-30T07:46:44.752Z",
+  "lessons": [
+    "manos",
+    "parpadeo"
+  ],
+  "operationName": "projects/trusty-entity-515002-k7/locations/us-central1/publishers/google/models/veo-3.1-fast-generate-001/operations/84578c9c-2e38-47ef-9fc0-50711c290eba",
+  "candidateName": "E01-P02-veo-candidato.mp4"
+}

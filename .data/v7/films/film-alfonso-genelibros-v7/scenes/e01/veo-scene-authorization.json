@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "sceneLabel": "E01",
+  "totalUsd": 5.4,
+  "createdAt": "2026-11-30T07:39:17.114Z",
+  "shots": [
+    {
+      "shotId": "E01-P01",
+      "revisionId": "v20261130073703804-92b8279a-c90a-499c-adf7-33cbd3d8ae31",
+      "estimatedUsd": 0.9
+    },
+    {
+      "shotId": "E01-P02",
+      "revisionId": "v20261130073719368-5acd2486-40ca-4d2d-8a01-8cb9ed5196c5",
+      "estimatedUsd": 0.9
+    },
+    {
+      "shotId": "E01-P03",
+      "revisionId": "v20261130073733808-e47eb510-05e1-4136-a37e-f344617c580b",
+      "estimatedUsd": 0.9
+    },
+    {
+      "shotId": "E01-P04",
+      "revisionId": "v20261130073746640-fe9afd64-1dbd-4f05-8f68-737716e3940e",
+      "estimatedUsd": 0.9
+    },
+    {
+      "shotId": "E01-P05",
+      "revisionId": "v20261130073802657-5cea3cb0-13ee-42a7-9a83-32b916e40cc1",
+      "estimatedUsd": 0.9
+    },
+    {
+      "shotId": "E01-P06",
+      "revisionId": "v20261130073817445-808296ba-0b7a-4ffa-b41a-1cf3911ab19f",
+      "estimatedUsd": 0.9
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "puntuacion": 5,
+  "coincideConGuion": 6,
+  "identidad": 10,
+  "textoEnPantalla": false,
+  "bocasHablando": false,
+  "problemas": [
+    {
+      "tipo": "Contenido",
+      "gravedad": "medio",
+      "descripcion": "Solo aparecen dos monedas sobre la mesa en lugar de las tres especificadas en el guion.",
+      "segundo": 0
+    },
+    {
+      "tipo": "Anatomía",
+      "gravedad": "critico",
+      "descripcion": "Las manos y dedos de Alfonso presentan deformaciones y movimientos poco naturales (morphing) al inicio de la toma.",
+      "segundo": 0
+    }
+  ],
+  "veredicto": "rehacer",
+  "motivo": "La toma falla en la cantidad de elementos clave (monedas) y presenta problemas graves de anatomía en las manos, lo que invalida la calidad cinematográfica requerida.",
+  "promptSugerido": "Primer plano de Alfonso, dominicano de 26 años de piel morena, cabello negro rizado corto, barba ligera, ojos marrones profundos y complexión delgada, vistiendo una camisa azul desgastada. Alfonso está sentado frente a una mesa de madera muy deteriorada donde descansan exactamente tres monedas metálicas. Mantiene una expresión de profunda tristeza y melancolía, observando las monedas con la boca cerrada. Sus manos están apoyadas sobre la mesa de forma natural y estática, sin tocar las monedas, asegurando una anatomía perfecta de los dedos. Atmósfera cinematográfica con paleta de azules fríos y grises, iluminación volumétrica natural, lente anamórfica, texturas realistas y gran profundidad de campo. Movimiento de cámara muy suave, sin texto ni subtítulos.",
+  "model": "gemini-3-flash-preview",
+  "inputTokens": 1695,
+  "outputTokens": 1848,
+  "costUsd": 0.0063915,
+  "label": "E01-P01",
+  "videoSha256": "cb15f836a2f7e12b54a5c116fcc495df1bb3fe2d807c7e4cc9ffb3660317e159",
+  "reviewedAt": "2026-11-30T07:43:14.055Z"
+}

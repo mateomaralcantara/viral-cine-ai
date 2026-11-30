@@ -1,0 +1,31 @@
+{
+  "puntuacion": 7,
+  "coincideConGuion": 10,
+  "identidad": 10,
+  "textoEnPantalla": false,
+  "bocasHablando": false,
+  "problemas": [
+    {
+      "tipo": "Anatomía",
+      "gravedad": "medio",
+      "descripcion": "Las manos de Alfonso y Laura presentan deformaciones y fusiones de dedos al interactuar con el tallo de la flor.",
+      "segundo": 2
+    },
+    {
+      "tipo": "Movimiento",
+      "gravedad": "leve",
+      "descripcion": "La flor experimenta un ligero parpadeo y cambio de forma durante la entrega.",
+      "segundo": 3
+    }
+  ],
+  "veredicto": "revisar",
+  "motivo": "La toma cumple muy bien con la estética, la iluminación y la caracterización de los personajes, pero los fallos anatómicos en las manos durante la acción principal requieren una revisión técnica.",
+  "promptSugerido": "",
+  "model": "gemini-3-flash-preview",
+  "inputTokens": 1796,
+  "outputTokens": 1891,
+  "costUsd": 0.006571,
+  "label": "E01-P03",
+  "videoSha256": "ef5d19fa795157b4f694041c387dcc157e8f3be9654a10afe48e7b6b7a3a1cd7",
+  "reviewedAt": "2026-11-30T07:47:32.528Z"
+}

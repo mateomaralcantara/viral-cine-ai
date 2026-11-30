@@ -1,0 +1,29 @@
+{
+  "label": "E01-P03",
+  "originalSha256": "ef5d19fa795157b4f694041c387dcc157e8f3be9654a10afe48e7b6b7a3a1cd7",
+  "attempt": 1,
+  "plan": {
+    "attempt": 1,
+    "zoom": 1.18,
+    "anchorX": 0.5,
+    "anchorY": 0,
+    "window": null,
+    "speed": 1,
+    "deflicker": true,
+    "muteOriginal": false,
+    "actions": [
+      "Quitar parpadeo y ruido",
+      "Zoom hacia arriba para sacar las manos del encuadre",
+      "Igualar color y dar nitidez ligera"
+    ],
+    "unfixable": []
+  },
+  "before": {
+    "puntuacion": 7,
+    "veredicto": "revisar"
+  },
+  "after": null,
+  "afterReview": null,
+  "verifiedByAi": false,
+  "createdAt": "2026-11-30T12:45:08.646Z"
+}

@@ -1,0 +1,27 @@
+{
+  "label": "E01-P02",
+  "originalSha256": "6fde586eee0b256c1bc32705771eb49a78a5cab601fb85a4f0c8f31c26a00650",
+  "attempt": 1,
+  "plan": {
+    "attempt": 1,
+    "zoom": 1,
+    "anchorX": 0.5,
+    "anchorY": 0.5,
+    "window": null,
+    "speed": 1,
+    "deflicker": false,
+    "muteOriginal": false,
+    "actions": [
+      "Igualar color y dar nitidez ligera"
+    ],
+    "unfixable": []
+  },
+  "before": {
+    "puntuacion": 7,
+    "veredicto": "revisar"
+  },
+  "after": null,
+  "afterReview": null,
+  "verifiedByAi": false,
+  "createdAt": "2026-11-30T12:45:00.254Z"
+}
