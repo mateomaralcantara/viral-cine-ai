@@ -5,7 +5,7 @@
  *   npm run voces -- convidados --generar   genera con ElevenLabs solo las voces que faltan
  *   npm run montar -- convidados            película final: video + voces + (música) + cierre. Gratis, local.
  *       --musica "C:\ruta\cancion.mp3"     música de fondo (o deja musica.mp3 en la carpeta de la película)
- *       --voz-oficial-camara [--toma E01-P04]   (prueba) diálogos en cámara con la voz oficial del personaje
+ *       (montar usa sola la voz oficial convertida de cada diálogo en cámara; --voz-del-video usa la de Veo)
  *       --escena E03                       avance de UNA escena (sin apertura ni créditos)
  *       --sin-portada                      sin la portada del libro al final
  *       --sin-apertura / --sin-creditos      sin la apertura (reparto y agentes) o sin los créditos finales
@@ -615,7 +615,8 @@ async function montar() {
       const onCamera = isOnCamera(shot);
       const speaker = speakerKey(film.id, shot.speakerId);
       const hasLine = !onCamera && (shot.spokenText ?? '').trim().length > 0;
-      const camVoice = onCamera && flag('--voz-oficial-camara') ? await cameraVoiceFor(label, src) : null;
+      // La voz oficial convertida se usa siempre que exista para ESE video (--voz-del-video la desactiva).
+      const camVoice = onCamera && !flag('--voz-del-video') ? await cameraVoiceFor(label, src) : null;
       const voice = camVoice ?? (hasLine && await exists(voiceFile(label)) ? voiceFile(label) : null);
       if (hasLine && !voice) missingVoice.push(label);
       if (hasLine && voice && !camVoice) {
