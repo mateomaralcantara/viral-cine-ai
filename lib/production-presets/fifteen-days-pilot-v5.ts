@@ -14,7 +14,7 @@ export const FIFTEEN_DAYS_INPUT_V5: ProjectInput = {
   title: '15 DÍAS',
   premise:
     'Elena, una madre abandonada por su esposo y separada temporalmente de sus hijos, cae en la indigencia. Una mujer que vivió una historia semejante descubre que Elena escribe en un cuaderno y le muestra una vía para publicar su historia en Libroseller. Durante quince días Elena reconstruye disciplina, voz y propósito. Meses después recupera estabilidad, dignidad y a sus hijos. La historia evita promesas de riqueza instantánea: el verdadero triunfo es recuperar su vida.',
-  durationMinutes: 12,
+  durationMinutes: 13,
   genre: 'Drama contemporáneo de superación',
   audience: 'Público adulto y familiar de habla hispana',
   visualStyle:
@@ -683,6 +683,16 @@ const sceneDefs: Array<{
     narration: '',
     dialogue: 'Sofía: Mami, ¿ya terminaste?\nElena: Ese capítulo sí.',
     characterIds: [IDS.elena, IDS.sofia, IDS.mateo]
+  },
+  {
+    title: 'Cada depósito',
+    durationSeconds: 70,
+    summary:
+      'Capítulo final. Elena oye el tono de mensaje de su teléfono, lo abre y ve en la pantalla la notificación de un depósito del marketplace editorial BestSeller (interfaz azul oscuro, portadas de libros): primero US$500. Luego llegan más: US$1,000, US$2,000, cada una recibida con alivio sereno, sin celebración ostentosa. Con ese dinero compra su propio vehículo y lo recibe con las llaves en la mano junto a Sofía y Mateo. Raúl la ve llegar desde lejos; no hay reproche ni burla, solo el peso silencioso de comprender lo que dejó ir y la pena de haberla dejado. Elena no se detiene a mirarlo: sube a sus hijos y arranca hacia su vida.',
+    narration: '',
+    dialogue:
+      'Mateo: ¿Es nuestro?\nElena: Es nuestro. Cada página nos trajo hasta aquí.',
+    characterIds: [IDS.elena, IDS.raul, IDS.sofia, IDS.mateo]
   }
 ];
 

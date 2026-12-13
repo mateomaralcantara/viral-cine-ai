@@ -10,19 +10,19 @@ import {
   buildFifteenDaysPilotPlanV5
 } from '../lib/production-presets/fifteen-days-pilot-v5';
 
-test('15 DÍAS v5 valida input, 13 escenas, 5 personajes y 8 tomas piloto', () => {
+test('15 DÍAS v5 valida input, 14 escenas, 5 personajes y 8 tomas piloto', () => {
   const input = ProjectInputSchema.parse(FIFTEEN_DAYS_INPUT_V5);
   const plan = FilmPlanSchema.parse(buildFifteenDaysPilotPlanV5());
 
-  assert.equal(input.durationMinutes, 12);
-  assert.equal(plan.scenes.length, 13);
+  assert.equal(input.durationMinutes, 13);
+  assert.equal(plan.scenes.length, 14);
   assert.equal(plan.characters.length, 5);
   assert.equal(plan.realMotion?.characterBible.length, 5);
   assert.equal(plan.realMotion?.pilotShotIds.length, 8);
   assert.equal(FIFTEEN_DAYS_PILOT_SHOTS_V5.length, 8);
   assert.equal(
     plan.scenes.reduce((sum, scene) => sum + scene.durationSeconds, 0),
-    720
+    790
   );
 });
 

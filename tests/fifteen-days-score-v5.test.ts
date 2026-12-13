@@ -9,7 +9,7 @@ import {
 test('15 DÍAS tiene un score emocional 5.0 válido y original por cues', () => {
   const parsed = MusicPlanSchema.parse(FIFTEEN_DAYS_SCORE_V5);
   assert.equal(parsed.version, '5.0-emotional-score-v1');
-  assert.equal(parsed.cues.length, 11);
+  assert.equal(parsed.cues.length, 12);
   assert.equal(parsed.cues.filter((cue) => cue.emotionalPeak).length, 1);
   assert.equal(parsed.cues.find((cue) => cue.emotionalPeak)?.id, 'cue-10-children-home');
   assert.equal(parsed.cues.every((cue) => cue.noVocals), true);

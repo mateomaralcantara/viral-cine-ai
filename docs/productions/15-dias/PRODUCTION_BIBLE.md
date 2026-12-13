@@ -3,7 +3,7 @@
 ## Formato
 
 - Género: drama contemporáneo de reconstrucción.
-- Duración objetivo: 11–13 minutos.
+- Duración objetivo: 12–13 minutos.
 - Idioma: español.
 - Relación principal: 16:9.
 - Modo final: REAL MOTION.
@@ -39,3 +39,7 @@ Criterio de aceptación: 8/8 deben ser video generativo real, con Elena consiste
 ## Soundtrack
 
 La guía musical oficial vive en `MUSIC_BIBLE.md` y el plan estructurado en `FIFTEEN_DAYS_SCORE_V5`.
+
+## Capítulo final: «Cada depósito» (escena 14)
+
+Elena oye el tono de mensaje, abre el teléfono y ve notificaciones de depósito del marketplace BestSeller de US$500, US$1,000, US$2,000. Elena compra su propio vehículo con Sofía y Mateo; Raúl la ve llegar y siente pena de haberla dejado, sin reproche ni burla. Tono: dignidad y libertad, no ostentación ni venganza. El clímax emocional sigue siendo el reencuentro con los hijos (cue 12, intensidad 0.4).

@@ -206,6 +206,23 @@ export const FIFTEEN_DAYS_SCORE_V5: MusicPlan = {
       allowSilenceBeforeSeconds: 2,
       emotionalPeak: false,
       noVocals: true
+    },
+    {
+      id: 'cue-12-every-deposit',
+      title: 'Cada depósito',
+      startSeconds: 720,
+      endSeconds: 790,
+      emotion: 'alivio digno, libertad serena, arrepentimiento silencioso ajeno',
+      intensity: 0.4,
+      tempoBpm: 58,
+      instrumentation: ['piano', 'cello', 'cuerdas suaves'],
+      motif: 'El motivo de Elena avanza estable y cálido; al aparecer Raúl se reduce a piano solo, sin tono de venganza.',
+      prompt:
+        'Original gentle closing cinematic score, warm piano and lyrical cello, 58 BPM, quiet dignity and freedom, soft strings that open slightly as the car pulls away, a single sparse piano phrase for the husband watching in regret, no triumph, no brass, no drums, no vocals, no lyrics, no commercial feeling, fade to a hopeful open chord.',
+      dialogueDuckDb: -11,
+      allowSilenceBeforeSeconds: 3,
+      emotionalPeak: false,
+      noVocals: true
     }
   ]
 };
