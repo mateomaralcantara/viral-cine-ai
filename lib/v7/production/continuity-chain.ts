@@ -13,6 +13,7 @@ import path from 'node:path';
 import { promisify } from 'node:util';
 import { shotShows } from './character-reference';
 import { characterKeyFromId, listSheets, masterPath, type CharacterSheet } from './character-identity';
+import { FRAME_FORMATS, fillFrameFilter, framePromptLabel, type FrameFormat } from './frame-format';
 
 const run = promisify(execFile);
 const exists = (f: string) => access(f).then(() => true, () => false);
@@ -45,10 +46,10 @@ export function anchorCandidates(scenes: SceneLike[], label: string, castKeys: s
 }
 
 /** Extrae un fotograma nítido (a 40 % de la duración) de un video aprobado. */
-export async function extractAnchorFrame(video: string, out: string) {
+export async function extractAnchorFrame(video: string, out: string, frame: FrameFormat = FRAME_FORMATS['16:9']) {
   const { stdout } = await run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', video]);
   const at = Math.max(0, (Number(stdout.trim()) || 4) * 0.4);
-  await run('ffmpeg', ['-nostdin', '-v', 'error', '-y', '-ss', at.toFixed(2), '-i', video, '-frames:v', '1', '-vf', 'scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720', '-q:v', '2', out]);
+  await run('ffmpeg', ['-nostdin', '-v', 'error', '-y', '-ss', at.toFixed(2), '-i', video, '-frames:v', '1', '-vf', fillFrameFilter(frame), '-q:v', '2', out]);
   if (!(await exists(out))) throw new Error('No se pudo extraer el fotograma de ' + path.basename(video));
   return out;
 }
@@ -58,13 +59,13 @@ export async function extractAnchorFrame(video: string, out: string) {
  * retratos de los personajes (1..n) · plano maestro del decorado (si hay) · fotograma de la toma anterior aprobada (si hay).
  */
 export function continuityKeyframePrompt(cast: Array<{ nombre: string; descripcion: string }>, shotPrompt: string,
-  opts: { anchorLabel?: string; costume?: string; set?: { nombre: string; descripcion: string } } = {}) {
+  opts: { anchorLabel?: string; costume?: string; set?: { nombre: string; descripcion: string }; frame?: FrameFormat } = {}) {
   let n = 0;
   const who = cast.map((c) => `Imagen ${++n}: retrato oficial de ${c.nombre}${c.descripcion ? ` (${c.descripcion})` : ''}.`).join('\n');
   const setImage = opts.set ? ++n : 0;
   const anchorImage = opts.anchorLabel ? ++n : 0;
   return [
-    'Crea el PRIMER FOTOGRAMA de una toma de cine (16:9, fotografía hiperrealista, iluminación cinematográfica).',
+    `Crea el PRIMER FOTOGRAMA de una toma de cine (${framePromptLabel(opts.frame ?? FRAME_FORMATS['16:9'])}, fotografía hiperrealista, iluminación cinematográfica).`,
     cast.length ? 'CARAS: los retratos oficiales adjuntos. En la escena deben ser EXACTAMENTE esas mismas personas: misma cara, mismos rasgos, misma edad, mismo pelo y misma barba. No las rejuvenezcas ni las cambies.' : '',
     who,
     cast.length ? `CADA PERSONA APARECE UNA SOLA VEZ: ${cast.map((c) => c.nombre).join(', ')}${cast.length === 1 ? ' es la única persona de la imagen' : ' y nadie más'}. Nada de dobles, clones, reflejos con otra postura ni la misma persona repetida.` : '',

@@ -11,6 +11,7 @@ import { isLocked } from './shot-lock';
 import { masterPath, serieOf, type CharacterSheet } from './character-identity';
 import { anchorCandidates, approvedSheets, castInShot, continuityKeyframePrompt, extractAnchorFrame } from './continuity-chain';
 import { GeminiImageMaker, IMAGE_USD, imageRef } from './gemini-image';
+import { filmFrameFormat } from './frame-format';
 import { activeLessons, applyLessons, readCounts } from '@/lib/v7/qa/lessons';
 import { approvedSet } from './set-master';
 
@@ -64,6 +65,8 @@ export async function planContinuity(filmId: string, opts: { scene?: string; sho
 export async function makeContinuity(filmId: string, serie: string, jobs: ContinuityJob[], log: (s: string) => void = console.log) {
   const root = v7FilmRoot(filmId);
   const maker = new GeminiImageMaker();
+  // Las fotos de partida salen en el formato de la película (vertical para anuncios).
+  const format = await filmFrameFormat(filmId);
   const lessons = activeLessons(await readCounts());
   const done: string[] = [];
   const failed: Array<{ label: string; error: string }> = [];
@@ -76,10 +79,10 @@ export async function makeContinuity(filmId: string, serie: string, jobs: Contin
         const video = (await currentShotVideo(adir, j.anchor))!.file;
         const frame = path.join(root, j.label.toLowerCase(), 'continuidad', `${j.label}-ancla-${j.anchor}.jpg`);
         await mkdir(path.dirname(frame), { recursive: true });
-        refs.push(await imageRef(await extractAnchorFrame(video, frame)));
+        refs.push(await imageRef(await extractAnchorFrame(video, frame, format)));
       }
       const text = applyLessons(j.prompt, lessons).text;
-      await maker.make(refs, continuityKeyframePrompt(j.cast.map((c) => ({ nombre: c.nombre, descripcion: c.descripcion })), text, { anchorLabel: j.anchor ?? undefined, costume: j.costume, set: j.set ?? undefined }), shotReferencePath(filmId, j.label));
+      await maker.make(refs, continuityKeyframePrompt(j.cast.map((c) => ({ nombre: c.nombre, descripcion: c.descripcion })), text, { anchorLabel: j.anchor ?? undefined, costume: j.costume, set: j.set ?? undefined, frame: format }), shotReferencePath(filmId, j.label), format);
       await savePromptRevision(filmId, j.label, j.prompt);
       await writeFile(path.join(root, j.label.toLowerCase(), 'continuidad.json'), JSON.stringify({ label: j.label, personajes: j.cast.map((c) => c.key), decorado: j.set?.nombre ?? null, ancla: j.anchor, fecha: new Date().toISOString() }, null, 2) + '\n');
       done.push(j.label);

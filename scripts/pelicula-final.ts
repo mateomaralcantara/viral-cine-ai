@@ -34,6 +34,8 @@ import { speakerKey } from '../lib/v7/production/film-voice-mix';
 import { isLocked, isRemoved } from '../lib/v7/production/shot-lock';
 import { gateEnabled } from '../lib/v7/qa/quality-gate';
 import { translateToEnglish } from '../lib/v7/production/subtitle-translate';
+import { FRAME_FORMATS, fitFrameFilter, frameFormatOf } from '../lib/v7/production/frame-format';
+import { isAdFilm } from '../lib/v7/ads/ad-film';
 import { convertSpeech, STS_CREDITS_PER_SECOND } from '../lib/v7/production/voice-conversion';
 import {
   buildSrt, cuesForLine, isOnCamera, onCameraPlan, pickCasting, speechSeconds, type SubtitleCue, planCharacters, shotTiming, voicePlan, voiceSettings, voiceTreatment, ttsText, muteVideoUnder, VOICE_ALIASES, VOICE_START_SECONDS,
@@ -246,7 +248,9 @@ async function voces() {
 }
 
 // ---------------------------------------------------------------- MONTAJE
-const VF = 'scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=24,format=yuv420p';
+// Cuadro de la película (1280×720, o 720×1280 en vertical): se fija al empezar el montaje.
+let FRAME = FRAME_FORMATS['16:9'];
+const vfFrame = () => fitFrameFilter(FRAME) + ',setsar=1,fps=24,format=yuv420p';
 const ENC = ['-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-c:a', 'aac', '-ar', '48000', '-ac', '2', '-b:a', '192k'];
 const fmt = (n: number) => n.toFixed(3);
 
@@ -272,7 +276,7 @@ async function shotPart(work: string, index: number, label: string, video: strin
   // solo si no alcanza se congela el último instante. Los diálogos en cámara nunca se ralentizan.
   const slow = t.freeze > 0 && !opts.onCamera && !opts.cameraVoice ? Math.max(0.7, videoSeconds / t.total) : 1;
   const stillFreeze = Math.max(0, Math.round((t.total - videoSeconds / slow) * 1000) / 1000);
-  const vf = (slow < 1 ? `setpts=PTS/${slow.toFixed(4)},` : '') + VF +
+  const vf = (slow < 1 ? `setpts=PTS/${slow.toFixed(4)},` : '') + vfFrame() +
     (slow < 1 ? (stillFreeze > 0.05 ? `,tpad=stop_mode=clone:stop_duration=${fmt(stillFreeze)}` : '') : (t.freeze > 0 ? `,tpad=stop_mode=clone:stop_duration=${fmt(t.freeze)}` : ''));
   // Con la voz oficial convertida, el audio original de Veo (con la voz inventada) no se usa.
   const amb = !opts.cameraVoice && !opts.muteVideo && (ambient || opts.onCamera) && await hasAudio(video)
@@ -533,6 +537,10 @@ async function montar() {
     try { await run(tool, ['-version']); } catch { throw new Error('Falta ' + tool + ' en el PATH.'); }
   }
   const { film } = await readV7FilmBundle(filmId);
+  FRAME = frameFormatOf(film);
+  // Anuncios y películas verticales: solo las tomas (sin apertura, títulos, créditos ni portada, que están
+  // diseñados en 16:9). El acabado para redes (subtítulos grandes, gancho y llamada a la acción) va aparte.
+  const plain = isAdFilm(film) || FRAME.ratio !== '16:9';
   const stamp = new Date().toISOString().replace(/\D/g, '').slice(0, 14);
   const finalDir = path.join(root, 'final');
   const work = path.join(finalDir, 'trabajo-' + stamp);
@@ -557,7 +565,7 @@ async function montar() {
   let cursor = 0;
   const spansOpening: Array<{ label: string; start: number; seconds: number }> = [];
   const onlyScene = option('--escena')?.toUpperCase();
-  if (!flag('--sin-apertura') && !onlyScene) {
+  if (!flag('--sin-apertura') && !onlyScene && !plain) {
     const opening = await openingSequence(work, film, facts, font);
     for (const c of opening) { parts.push(c.out); cursor += c.seconds; }
     spansOpening.push({ label: 'APERTURA', start: 0, seconds: cursor });
@@ -606,7 +614,7 @@ async function montar() {
   if (!parts.length) throw new Error('No hay videos generados todavía.');
 
   const closing = typeof film.metadata?.closingCard === 'string' ? film.metadata.closingCard as string : '';
-  if (closing && !onlyScene) {
+  if (closing && !onlyScene && !plain) {
     const voice = await exists(voiceFile('CIERRE')) ? voiceFile('CIERRE') : null;
     const secs = Math.max(6, voice ? (await probe(voice)) + 2 : 6);
     parts.push(await cardPart(work, 'cierre-pregunta', splitLine(closing), secs, voice, null, font));
@@ -617,17 +625,17 @@ async function montar() {
   const book = typeof film.metadata?.book === 'string' ? (film.metadata.book as string).split('—') : [film.title];
   const author = typeof film.metadata?.author === 'string' ? 'Una novela de ' + film.metadata.author : '';
   const endLines = Array.isArray(film.metadata?.endCardLines) ? (film.metadata.endCardLines as unknown[]).map(String) : null;
-  if (!onlyScene) parts.push(await cardPart(work, 'cierre-titulo', endLines ?? [book[0].trim().toUpperCase(), ...(book[1] ? [book[1].trim()] : []), ...(author ? [author] : [])], 6, null, endLines ? null : cover, font));
-  if (!onlyScene) console.log('  OK cierre: ' + (cover ? 'portada del libro' : 'título del libro'));
+  if (!onlyScene && !plain) parts.push(await cardPart(work, 'cierre-titulo', endLines ?? [book[0].trim().toUpperCase(), ...(book[1] ? [book[1].trim()] : []), ...(author ? [author] : [])], 6, null, endLines ? null : cover, font));
+  if (!onlyScene && !plain) console.log('  OK cierre: ' + (cover ? 'portada del libro' : 'título del libro'));
   let endSeconds = 0;
-  if (!flag('--sin-creditos') && !onlyScene) {
+  if (!flag('--sin-creditos') && !onlyScene && !plain) {
     const credits = await endCreditsSequence(work, facts, font, serieOf(film));
     for (const c of credits) { parts.push(c.out); endSeconds += c.seconds; }
     console.log(`  OK créditos finales: ${credits.length} tarjetas`);
   }
   // La portada del libro cierra la película (después de los créditos).
   // Si la tarjeta de título ya mostró la portada, no se repite al final.
-  const finalCover = onlyScene || flag('--sin-portada') || (!endLines && cover) ? null : await bookCover(serieOf(film));
+  const finalCover = onlyScene || plain || flag('--sin-portada') || (!endLines && cover) ? null : await bookCover(serieOf(film));
   if (finalCover) {
     parts.push((await coverCard(work, finalCover, 7)).out);
     endSeconds += 7;

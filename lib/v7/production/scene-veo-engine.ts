@@ -26,6 +26,7 @@ import { veoSeconds } from '@/lib/v7/production/cinema-core-policy';
 import { DOS_TOQUES_SCENE_PROMPTS } from '@/lib/v7/presets/dos-toques-scene-prompts';
 import { continuityBlock } from '@/lib/v7/production/continuity-chain';
 import { serieOf } from '@/lib/v7/production/character-identity';
+import { frameFormatOf } from '@/lib/v7/production/frame-format';
 
 const command = promisify(execFile);
 const SCENE_LABEL = /^E\d{2}$/;
@@ -217,7 +218,9 @@ export async function scenePlan(filmId: string, sceneLabel: string) {
     spokenText: shot.spokenText,
     defaultPrompt: curatedPrompt(filmId, label, shot)
   }));
-  return { filmId, sceneLabel, sceneId: entry.scene.id, title: entry.scene.title, shots, legacy: isLegacyScene(filmId, sceneLabel) };
+  // Formato de la película: Veo genera en vertical (9:16) para anuncios y en horizontal (16:9) para cine.
+  const aspectRatio = frameFormatOf(film).ratio;
+  return { filmId, sceneLabel, sceneId: entry.scene.id, title: entry.scene.title, shots, legacy: isLegacyScene(filmId, sceneLabel), aspectRatio };
 }
 
 function defaultPrompt(visual: string, camera: string) {
@@ -693,7 +696,7 @@ async function submitLocked(filmId: string, plan: Awaited<ReturnType<typeof scen
             ...(reference ? [{ type: 'image' as const, data: reference.bytes.toString('base64'), mime_type: 'image/jpeg' as const }] : []),
             { type: 'text' as const, text: revision.promptText + (reference ? ' Use the supplied image as the opening frame.' : '') }
           ],
-          response_format: { type: 'video', aspect_ratio: '16:9', delivery: 'uri', duration: shot.providerSeconds + 's' },
+          response_format: { type: 'video', aspect_ratio: plan.aspectRatio, delivery: 'uri', duration: shot.providerSeconds + 's' },
           background: true,
           store: true
         } as Parameters<ReturnType<typeof googleClient>['interactions']['create']>[0]) as { id?: string };
@@ -716,7 +719,7 @@ async function submitLocked(filmId: string, plan: Awaited<ReturnType<typeof scen
           ...(reference ? { image: { imageBytes: reference.bytes.toString('base64'), mimeType: 'image/jpeg' } } : {})
         },
         config: {
-          aspectRatio: '16:9', numberOfVideos: 1, durationSeconds: shot.providerSeconds, resolution: '720p',
+          aspectRatio: plan.aspectRatio, numberOfVideos: 1, durationSeconds: shot.providerSeconds, resolution: '720p',
           personGeneration: reference || record.platform === 'vertex' ? 'allow_adult' : 'allow_all',
           // Veo tiende a incrustar subtítulos cuando hay diálogo: se prohíben de forma explícita.
           negativePrompt: [VEO_NEGATIVE_PROMPT, ...lessons.negative].join(', '),

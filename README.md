@@ -144,6 +144,7 @@ La dirección recomendada para la siguiente versión es un **router multi-provee
 
 ## Documentación
 
+- [Modo anuncio: anuncios virales verticales](docs/ANUNCIOS.md)
 - [Pipeline Real Cinema 4.x](docs/VIRALCINE_4_REAL_CINEMA_PIPELINE.md)
 - [Arquitectura](docs/ARCHITECTURE.md)
 - [Proveedores](docs/API_PROVIDERS.md)
