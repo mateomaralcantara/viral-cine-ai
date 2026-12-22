@@ -10,6 +10,7 @@ import {
   Gauge,
   Languages,
   LoaderCircle,
+  Megaphone,
   GitMerge,
   ShieldCheck,
   Sparkles,
@@ -181,9 +182,15 @@ export default function V7StudioHome() {
               historia, casting, voces, música, continuidad, producción, QA y master.
             </p>
           </div>
-          <div className="rounded-2xl border border-emerald-400/20 bg-emerald-500/[.08] px-4 py-3 text-sm font-bold text-emerald-300">
-            <ShieldCheck className="mr-2 inline h-4 w-4" />
-            CREAR PROYECTO = US$0
+          <div className="grid gap-3">
+            <div className="rounded-2xl border border-emerald-400/20 bg-emerald-500/[.08] px-4 py-3 text-sm font-bold text-emerald-300">
+              <ShieldCheck className="mr-2 inline h-4 w-4" />
+              CREAR PROYECTO = US$0
+            </div>
+            <a href="/v7/anuncios" className="rounded-2xl border border-amber-400/30 bg-amber-500/[.08] px-4 py-3 text-sm font-bold text-amber-200 hover:border-amber-300/60">
+              <Megaphone className="mr-2 inline h-4 w-4" />
+              ANUNCIOS VIRALES (vertical 9:16) →
+            </a>
           </div>
         </div>
       </header>

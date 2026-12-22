@@ -55,10 +55,13 @@ type Raw = {
 };
 
 export const slugKey = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'personaje';
-type Sec = 4 | 6 | 8;
-const onCameraSeconds = (line: string): Sec | null => { const n = speechSeconds(line) + 0.6; return n <= 4 ? 4 : n <= 6 ? 6 : n <= 8 ? 8 : null; };
-const voiceOverSeconds = (line: string): Sec | null => { const n = speechSeconds(line) + VOICE_START_SECONDS + VOICE_TAIL_SECONDS; return n <= 4 ? 4 : n <= 6 ? 6 : n <= 8 / 0.75 ? 8 : null; };
-const snap = (n: number): Sec => (n <= 4 ? 4 : n <= 6 ? 6 : 8);
+export type Sec = 4 | 6 | 8;
+/** Segundos de toma (4, 6 u 8) para una frase dicha en cámara; null si no cabe en 8 s. */
+export const onCameraSeconds = (line: string): Sec | null => { const n = speechSeconds(line) + 0.6; return n <= 4 ? 4 : n <= 6 ? 6 : n <= 8 ? 8 : null; };
+/** Segundos de toma para una frase en off; null si no cabe. */
+export const voiceOverSeconds = (line: string): Sec | null => { const n = speechSeconds(line) + VOICE_START_SECONDS + VOICE_TAIL_SECONDS; return n <= 4 ? 4 : n <= 6 ? 6 : n <= 8 / 0.75 ? 8 : null; };
+/** Redondea a 4, 6 u 8 s. */
+export const snap = (n: number): Sec => (n <= 4 ? 4 : n <= 6 ? 6 : 8);
 
 /** Parte una frase por oraciones, comas o, en último caso, por la mitad, hasta que quepa. */
 export function splitToFit(line: string, fits: (s: string) => boolean): string[] {

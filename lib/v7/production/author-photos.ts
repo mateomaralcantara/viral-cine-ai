@@ -12,6 +12,7 @@ import { indexedScenes } from './scene-approval-board';
 import { shotReferencePath } from './scene-veo-engine';
 import { isLocked, isRemoved } from './shot-lock';
 import { archiveFile } from './gemini-image';
+import { fillFrameFilter, filmFrameFormat } from './frame-format';
 
 const run = promisify(execFile);
 const exists = (f: string) => access(f).then(() => true, () => false);
@@ -32,7 +33,7 @@ export function assignPhotos(names: string[], sceneLabel: string, freeShots: str
   return out;
 }
 
-/** Convierte la foto a 1280×720 (lo que Veo espera) y la deja como foto de partida de la toma. */
+/** Convierte la foto al cuadro que Veo espera (1280×720, o 720×1280 en vertical) y la deja como foto de partida de la toma. */
 export async function saveAuthorPhoto(filmId: string, shotId: string, data: Buffer, originalName: string) {
   const dir = path.join(v7FilmRoot(filmId), shotId.toLowerCase());
   if (await isLocked(dir)) throw new Error(`${shotId} está FIJADA: no se cambia su foto.`);
@@ -42,7 +43,7 @@ export async function saveAuthorPhoto(filmId: string, shotId: string, data: Buff
   const out = shotReferencePath(filmId, shotId);
   const next = out + '.nueva.jpg';
   try {
-    await run('ffmpeg', ['-nostdin', '-v', 'error', '-y', '-i', tmp, '-vf', 'scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720', '-frames:v', '1', '-q:v', '2', next]);
+    await run('ffmpeg', ['-nostdin', '-v', 'error', '-y', '-i', tmp, '-vf', fillFrameFilter(await filmFrameFormat(filmId)), '-frames:v', '1', '-q:v', '2', next]);
   } catch { await rm(next, { force: true }); throw new Error(`«${originalName}» no es una imagen válida (usa JPG, PNG o WEBP).`); }
   finally { await rm(tmp, { force: true }); }
   await archiveFile(out);

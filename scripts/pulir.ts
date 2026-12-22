@@ -38,6 +38,7 @@ import { rewritePrompt } from '../lib/v7/qa/prompt-doctor';
 import { isLocked, lockShot } from '../lib/v7/production/shot-lock';
 import { activeLessons, learnFromDefects, readCounts } from '../lib/v7/qa/lessons';
 import type { ShotReview } from '../lib/v7/qa/shot-vision-review';
+import { filmFrameFormat } from '../lib/v7/production/frame-format';
 
 // El motor solo genera en el estudio local (desarrollo): este agente es local.
 (process.env as Record<string, string>).NODE_ENV ??= 'development';
@@ -181,7 +182,7 @@ async function anchorFrameAsReference(label: string) {
   const ref = shotReferencePath(filmId, label);
   const tmp = path.join(path.dirname(ref), 'continuidad', `${label}-ancla-${anchor}.jpg`);
   await mkdir(path.dirname(tmp), { recursive: true });
-  await extractAnchorFrame(video.file, tmp);
+  await extractAnchorFrame(video.file, tmp, await filmFrameFormat(filmId));
   await dropReference(label);
   await copyFile(tmp, ref);
   return true;

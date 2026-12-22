@@ -6,6 +6,7 @@ import path from 'node:path';
 import { promisify } from 'node:util';
 import type { FilmV7 } from '@/lib/v7/domain/film';
 import { v7FilmRoot } from '@/lib/v7/storage/film-store';
+import { fitFrameFilter, frameFormatOf } from '@/lib/v7/production/frame-format';
 import { readSceneApprovalBoard } from './scene-approval-board';
 import {resolveV7ShotVideo} from '@/lib/v7/production/shot-video-source';
 import { runFreeRepairLoop } from '@/lib/v7/orchestration/scene-family-engine';
@@ -79,7 +80,7 @@ export async function assembleApprovedSceneLocally(film:FilmV7,sceneId:string) {
       const args=['-nostdin','-v','error','-y','-i',src];
       if(!meta.hasAudio)args.push('-f','lavfi','-i','anullsrc=r=48000:cl=stereo');
       args.push('-map','0:v:0','-map',meta.hasAudio?'0:a:0':'1:a:0',
-        '-vf','scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=24,format=yuv420p',
+        '-vf',fitFrameFilter(frameFormatOf(film))+',setsar=1,fps=24,format=yuv420p',
         '-af','aresample=async=1,apad','-t',wanted.toFixed(3),
         '-c:v','libx264','-preset','veryfast','-crf','22',
         '-c:a','aac','-ar','48000','-ac','2','-movflags','+faststart',output);

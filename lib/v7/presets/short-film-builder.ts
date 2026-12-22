@@ -20,6 +20,8 @@ export type ShortFilmSpec = {
   id: string; title: string; premise: string; genre: string; audience: string; visualStyle: string;
   characters: ShortFilmCharacter[]; scenes: ShortFilmScene[];
   metadata?: Record<string, unknown>; continuityNotes?: string[];
+  /** Formato de imagen: 16:9 (cine, por defecto) o 9:16 (anuncios y redes verticales). */
+  aspectRatio?: '16:9' | '9:16';
 };
 
 const DEFAULT_SHOT_SECONDS = 8;
@@ -80,7 +82,7 @@ export function buildShortFilmBundle(spec: ShortFilmSpec, now: string = new Date
   const film = FilmV7Schema.parse({
     id: filmId, title: spec.title, premise: spec.premise, durationMinutes: Math.max(1, Math.ceil(stats.totalSeconds / 60)),
     genre: spec.genre, audience: spec.audience, visualStyle: spec.visualStyle,
-    language: 'es', aspectRatio: '16:9', budgetUsd: 0, acts,
+    language: 'es', aspectRatio: spec.aspectRatio ?? '16:9', budgetUsd: 0, acts,
     characters: spec.characters.map((c) => ({
       id: characterId(c.key), filmId, name: c.name, age: c.age, role: c.role, appearance: c.appearance,
       identityLock: c.appearance, immutableTraits: [c.appearance], personality: c.voice,
@@ -101,7 +103,7 @@ export function buildShortFilmBundle(spec: ShortFilmSpec, now: string = new Date
     film, assets: [], voiceProfiles, workflow: createInitialV7Workflow(now),
     creationInput: {
       title: spec.title, story: spec.premise, durationMinutes: film.durationMinutes, genre: spec.genre,
-      aspectRatio: '16:9', language: 'es', budgetUsd: 0, quality: 'cine'
+      aspectRatio: spec.aspectRatio ?? '16:9', language: 'es', budgetUsd: 0, quality: 'cine'
     }
   };
 }

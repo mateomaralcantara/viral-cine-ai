@@ -1,6 +1,6 @@
 /**
  * Genera una imagen con Gemini (Vertex o AI Studio) a partir de imágenes de
- * referencia + texto, y la guarda como JPG 1280×720 (lo que Veo espera).
+ * referencia + texto, y la guarda como JPG del tamaño que Veo espera (1280×720, o 720×1280 en vertical).
  * Lo reemplazado se mueve a «archivo»; nunca se borra.
  */
 import { execFile } from 'node:child_process';
@@ -8,6 +8,7 @@ import { access, mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { googleClient, videoPlatform } from '@/lib/v7/production/scene-veo-engine';
+import { FRAME_FORMATS, fillFrameFilter, type FrameFormat } from '@/lib/v7/production/frame-format';
 
 const run = promisify(execFile);
 const exists = (f: string) => access(f).then(() => true, () => false);
@@ -38,14 +39,14 @@ export class GeminiImageMaker {
     return googleClient(platform, platform === 'vertex' ? (process.env.V7_QA_LOCATION?.trim() || 'global') : undefined);
   })();
 
-  async make(refs: ImageRef[], prompt: string, out: string): Promise<string> {
+  async make(refs: ImageRef[], prompt: string, out: string, frame: FrameFormat = FRAME_FORMATS['16:9']): Promise<string> {
     for (;;) {
       const model = IMAGE_MODELS[this.modelIndex];
       try {
         const res = await this.ai.models.generateContent({
           model,
           contents: [{ role: 'user', parts: [...refs, { text: prompt }] }],
-          config: { responseModalities: ['TEXT', 'IMAGE'], imageConfig: { aspectRatio: '16:9' } }
+          config: { responseModalities: ['TEXT', 'IMAGE'], imageConfig: { aspectRatio: frame.ratio } }
         });
         const parts = res.candidates?.[0]?.content?.parts ?? [];
         const img = parts.find((p) => p.inlineData?.data && p.inlineData.mimeType?.startsWith('image/'));
@@ -59,7 +60,7 @@ export class GeminiImageMaker {
         await writeFile(tmp, Buffer.from(img.inlineData.data, 'base64'));
         await archiveFile(out);
         try {
-          await run('ffmpeg', ['-nostdin', '-v', 'error', '-y', '-i', tmp, '-vf', 'scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720', '-q:v', '2', out]);
+          await run('ffmpeg', ['-nostdin', '-v', 'error', '-y', '-i', tmp, '-vf', fillFrameFilter(frame), '-q:v', '2', out]);
         } finally { await rm(tmp, { force: true }); }
         this.quotaRetries = 0;
         return model;
