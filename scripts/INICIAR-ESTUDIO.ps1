@@ -3,9 +3,9 @@
 # Uso (PowerShell, dentro de viral-cine-v7-cinema-core):
 #   powershell -ExecutionPolicy Bypass -File .\scripts\INICIAR-ESTUDIO.ps1
 # Opcional:
-#   -Pelicula episodio1|episodio2|convidados|primera|dos-toques   (por defecto: episodio1)
+#   -Pelicula episodio1|episodio2|convidados|primera|dos-toques   (por defecto: la portada /v7)
 #   -Pestana personajes|studio|scenes|master             (por defecto: personajes)
-param([string]$Pelicula = 'episodio1', [string]$Pestana = 'personajes')
+param([string]$Pelicula = '', [string]$Pestana = 'personajes')
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 Set-Location $root
@@ -13,7 +13,7 @@ $films = @{
   'episodio1' = 'film-convidados-ep01-v7'; 'episodio2' = 'film-convidados-ep02-v7'; 'convidados' = 'film-los-convidados-al-agape-v7'
   'primera' = 'film-la-primera-pagina-v7'; 'dos-toques' = 'film-dos-toques-de-bocina-v7'
 }
-if (-not $films.ContainsKey($Pelicula)) { throw ('Película desconocida. Usa: ' + ($films.Keys -join ', ')) }
+if ($Pelicula -and -not $films.ContainsKey($Pelicula)) { throw ('Película desconocida. Usa: ' + ($films.Keys -join ', ')) }
 if (Get-NetTCPConnection -LocalPort 3010 -State Listen -ErrorAction SilentlyContinue) {
   throw 'El puerto 3010 ya está ocupado: hay otro servidor abierto. Ciérralo con Ctrl+C en su ventana y vuelve a intentarlo.'
 }
@@ -28,10 +28,12 @@ if ($fromEnv -notmatch '^[a-fA-F0-9]{64}$') {
 $env:V7_STUDIO_PAIR_CODE = [guid]::NewGuid().ToString('N') + [guid]::NewGuid().ToString('N')
 $env:V7_STUDIO_PAIR_EXPIRES = [DateTimeOffset]::UtcNow.AddMinutes(10).ToUnixTimeSeconds().ToString()
 
-$url = "http://127.0.0.1:3010/v7/films/$($films[$Pelicula])?tab=$Pestana"
+# Sin -Pelicula abre la portada (lista todas las películas que existan en tu carpeta de datos).
+$url = if ($Pelicula) { "http://127.0.0.1:3010/v7/films/$($films[$Pelicula])?tab=$Pestana" } else { 'http://127.0.0.1:3010/v7' }
 Write-Host ''
 Write-Host '=== VIRALCINE · ESTUDIO LOCAL ===' -ForegroundColor Cyan
-Write-Host "Película: $($films[$Pelicula])"
+Write-Host ("Película: " + $(if ($Pelicula) { $films[$Pelicula] } else { 'portada (todas)' }))
+Write-Host 'MCP Control Center: http://127.0.0.1:3010/v7/mcp'
 Write-Host "Se abrirá solo en el navegador cuando esté listo: $url" -ForegroundColor Green
 Write-Host 'Para apagarlo: Ctrl + C en esta ventana.' -ForegroundColor DarkGray
 Write-Host ''
