@@ -201,9 +201,14 @@ export default function V7StudioHome() {
               historia, casting, voces, música, continuidad, producción, QA y master.
             </p>
           </div>
-          <div className="rounded-2xl border border-emerald-400/20 bg-emerald-500/[.08] px-4 py-3 text-sm font-bold text-emerald-300">
-            <ShieldCheck className="mr-2 inline h-4 w-4" />
-            CREAR PROYECTO = US$0
+          <div className="flex flex-col items-end gap-2">
+            <div className="rounded-2xl border border-emerald-400/20 bg-emerald-500/[.08] px-4 py-3 text-sm font-bold text-emerald-300">
+              <ShieldCheck className="mr-2 inline h-4 w-4" />
+              CREAR PROYECTO = US$0
+            </div>
+            <a href="/v7/mcp" className="rounded-2xl border border-violet-400/30 bg-violet-500/10 px-4 py-2 text-sm font-bold text-violet-200 hover:bg-violet-500/20">
+              MCP Control Center · ChatGPT y Claude →
+            </a>
           </div>
         </div>
       </header>

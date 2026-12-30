@@ -18,5 +18,6 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/((?!_next/static|_next/image|favicon.ico).*)']
+  // /mcp, /oauth, /.well-known y /api/mcp tienen su propia autenticación (OAuth / URL firmada).
+  matcher: ['/((?!_next/static|_next/image|favicon.ico|mcp|oauth/|\\.well-known/|api/mcp/).*)']
 };
