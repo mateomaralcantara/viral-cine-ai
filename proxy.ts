@@ -1,6 +1,13 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { isExternalRequest } from '@/lib/v7/security/external-request';
 
 export function proxy(request: NextRequest) {
+  // Por un túnel (ChatGPT/Claude) solo se publica el MCP: /mcp, /oauth, /.well-known y /api/mcp,
+  // que el matcher deja fuera de este proxy. El estudio y su API siguen siendo solo locales.
+  // En Vercel (o con STUDIO_ALLOW_REMOTE=true) toda petición viene reenviada: ahí manda STUDIO_ACCESS_KEY.
+  if (!process.env.VERCEL && process.env.STUDIO_ALLOW_REMOTE !== 'true' && isExternalRequest(request.headers)) {
+    return new NextResponse('No encontrado', { status: 404, headers: { 'Cache-Control': 'no-store' } });
+  }
   const accessKey = process.env.STUDIO_ACCESS_KEY;
   if (!accessKey) return NextResponse.next();
 

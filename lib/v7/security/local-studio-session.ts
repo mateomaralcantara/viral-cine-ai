@@ -1,4 +1,5 @@
 import {createHmac,timingSafeEqual} from 'node:crypto';
+import {isExternalRequest} from './external-request';
 
 export const LOCAL_SESSION_COOKIE='viralcine_v7_local_session';
 const lifetime=8*60*60;
@@ -8,6 +9,8 @@ export function localOriginAllowed(request:Request){
  // real browser is on 127.0.0.1. Compare loopback host identities, protocol
  // and port, never the literal hostname string. Keep external origins blocked.
  if(process.env.NODE_ENV!=='development')return false;
+ // Un túnel llega por 127.0.0.1: el Host y las cabeceras reenviadas delatan que viene de fuera.
+ if(isExternalRequest(request.headers))return false;
  let target:URL;
  try{target=new URL(request.url);}
  catch{return false;}

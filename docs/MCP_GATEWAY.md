@@ -105,6 +105,14 @@ guionista = read, write · observador = read.
 8. **MCP Inspector**: en el Control Center pulsa «Token» junto a tu usuario y ejecuta
    `npx @modelcontextprotocol/inspector --cli http://127.0.0.1:3010/mcp --transport http --header "Authorization: Bearer <token>" --method tools/list`.
 
+## 5b. Seguridad del túnel
+
+Por el túnel **solo** se publican `/mcp`, `/oauth/*`, `/.well-known/*` y `/api/mcp/media`. Cualquier otra ruta
+(estudio, `/api/v7/*`, Control Center) responde **404** si la petición trae un Host que no es local o cabeceras de
+túnel (`cf-connecting-ip`, `ngrok-trace-id`…). La sesión local de administrador también se niega en ese caso
+(`lib/v7/security/external-request.ts`). Para abrir el estudio en remoto a propósito: `STUDIO_ALLOW_REMOTE=true`
+más `STUDIO_ACCESS_KEY`.
+
 ## 6. Pruebas (sin llamadas pagadas)
 
 `node --import tsx --test tests/mcp-gateway.test.ts` — 18 pruebas: discovery OAuth, 401, PKCE, reuso de código,
